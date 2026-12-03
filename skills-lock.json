@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "musicfree-plugin-dev": {
+      "commit": "41e387fd5fe597311c9adb3538d9de5cc557cf75",
+      "computedHash": "be04c6e340c00380111b3c03a5a10fd8193ed0ee010018a1229646588b30897f",
+      "skillPath": "skills/musicfree-plugin-dev/SKILL.md",
+      "source": "maotoumao/musicfree-skills",
+      "sourceType": "github"
+    },
+    "musicfree-themepack-dev": {
+      "commit": "41e387fd5fe597311c9adb3538d9de5cc557cf75",
+      "computedHash": "e174972620c1902eb955f31836accadf3c9864d4fe41302368f91a136b69fc19",
+      "skillPath": "skills/musicfree-themepack-dev/SKILL.md",
+      "source": "maotoumao/musicfree-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
