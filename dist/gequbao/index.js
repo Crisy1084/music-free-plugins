@@ -6,20 +6,29 @@ const BASE_URL = "https://www.gequbao.com";
 const DEFAULT_UA =
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0";
 const DEFAULT_COOKIE =
-    "visitor_id=eyJpdiI6InZzTDRMaTRFN2NkK2JDZW1keGdKMHc9PSIsInZhbHVlIjoiVVJZS1NzdUtPMGErZ1ZxR1lsNXNKZ2Vha1k1WWw1RGVEQ2VIdVVLN0g3VmRKWEdtWmtZV1VhVEJMNGZaRkxiYUJmKzU3QVlOTVFZUlU1b0Uza3RaY2JqV3dVQS9vYWJmNnY2RkJKZE5Fck09IiwibWFjIjoiZTBlNGI1OTBlYmE3ZDdhZWMwNTk0MDJlYWMyNTY5ZTYxOGM1Y2UwZDY0NGQ4OWY0OTUyMWM5ZTE4MDBjZDg5OSIsInRhZyI6IiJ9; cf_clearance=CgfPAbANEfpHap1yAbe3bg84-8yzYm_axfYGd3i_QeUWH4xu0RtY2ht_40ImYb4Lv1JVsEEb7fctB4Ckl2JViuya0OdaHi5IkqJdGgNfenB9W3kXXKyT47TvKxRoPlaw2ok4ukyl1TV98V8jBc1l1nwD3Fr8Ba-DFYkcD0LDHAiZJoQMRz1ebzm7lg2Dgu1upuieJjZmuu8UZBeOg2fdHOnkVy8ObNwcjpeDpa4MTfzv980qlt6YcTJgH9-z8De-TvAg8LLi_eNsCLple43pJU0UqyvhWIt2JH3rOIU36RD7iU8ZqbAcEC8e5EDRNkpjwl16lHVE7ZK98cpFDwQPLt7_uOFJLuywLNKJCDu1WXTkx7Vls1EhrYuf2pVCtTzna4QasGod0_wipsdEzV59pPTskIb_Br3VbBJabrvgTczO0Gs8X6hAbBpA3KQMZ9OqtZfsF68; gequbao_session=eyJpdiI6Im1Kb0pFdFVOUmdGYXR5MXR2bmwvb0E9PSIsInZhbHVlIjoiYlN3MFM0cXdQa3pSSUpJVzMyUlpaN2U5aHN0SmZoUG11eFErWVNHNzZRdVFLcmx1UG00UUZld0VlOWNxbEJvL01BRXFxUnJTbkt5b0t5cXF1TVowdlgvZ2w4L0VtOU1FRFhKTGhtaTdjMlZqWHlJL3dhckxSRlNJUVlBMWRZWlAiLCJtYWMiOiIzYjMxNTYyNzE5ZDhlMjRmOGEyNTk4NzhiMDlmZTAwOWNjZjVkYzNmMjEwZTkyZGZmYjVmNTVlNGQwZGEzMzYxIiwidGFnIjoiIn0%3D";
+    "server_session_582b29ad=2ceba28561ed72275f5e4705a9e04283; first_referer=eyJpdiI6ImVpc2EzZHdPNHh4dVdnV0tPeGJWN3c9PSIsInZhbHVlIjoiSi81REVzVlgvTHVrdzc0cUxWTVRJYm5QclNVK1lIeU5XdHdpSXlpZGVWdGtqVE5uUzUzTWNndHJ5WXkxRk5NZTZyb2VzVlVaYk9QNVYySWFwNER1SEE9PSIsIm1hYyI6ImI0NTkzN2M4MmNmMTYzOGE5YzgxNWUyZThhN2M4YTIwMTA3NTYxZjYyZGMxOTc5OTBiY2M2MzE5NmVlNGVlNzIiLCJ0YWciOiIifQ%3D%3D; visitor_id=eyJpdiI6InZzTDRMaTRFN2NkK2JDZW1keGdKMHc9PSIsInZhbHVlIjoiVVJZS1NzdUtPMGErZ1ZxR1lsNXNKZ2Vha1k1WWw1RGVEQ2VIdVVLN0g3VmRKWEdtWmtZV1VhVEJMNGZaRkxiYUJmKzU3QVlOTVFZUlU1b0Uza3RaY2JqV3dVQS9vYWJmNnY2RkJKZE5Fck09IiwibWFjIjoiZTBlNGI1OTBlYmE3ZDdhZWMwNTk0MDJlYWMyNTY5ZTYxOGM1Y2UwZDY0NGQ4OWY0OTUyMWM5ZTE4MDBjZDg5OSIsInRhZyI6IiJ9; visit_visitor_id=eyJpdiI6IkdobWExVDVTLzZHemh0ZVgwVWI5dFE9PSIsInZhbHVlIjoibk5tdi9FZkwrN09TZDg0OXptZzJ5dUxzVms5WEpvZVFKT1JRZldnQmZPcUVrajBNTVluLzZwSWx0c1Q2TGNpUVp0VnpKanBZMUlOUGVrZUpjbVIyalRQQ0hneTNZTzJJZk5vdEM5K3ZLMmFQbmtySldUeGtDUWxGeS9WQ0pOL1BWeGNFOE5BY2EraS80TVA2VDNYMjBRPT0iLCJtYWMiOiJlNmI2NTM0YzVkZTI4ODAzZTRlN2UzNjU5ODgzNzliYTg3ZTg0YjA0ODIzYzRhOTc1M2E0YzdiNjgxNThmZjU5IiwidGFnIjoiIn0%3D; cf_clearance=Cs_VF7l21r_8N5EzRZCTbOSue_kETBTZIgzSOGnvQAS4zIxB9gFi4bPSPqs_UgMUIS-QanVRSF_u2deWuUosbBw2UcCW5YC6wZCqrgh31pF-DmudQBLLfPsN8TUwXzlm1JJIwfVfAgW_z34mVRAfmnEhXDXnd_xZW4CToBFxghs-Z_NODvjRfwunOfpI40hxpNYgLWp0dBLlX8I6lYCcCez8dwtjj_GOn1mcqXFxwn7frve_LM43l7BShEPcohKV3FW-91_1e0jMKgq8i8gDYa9KyRES3Q3bj_CuhPOrt-OiogVodB62XOS4ZaHKj9k8CbOdGWLrEnvx1n54YfHiwKHCN3Nnmb41K4n-pifMVZctic82A9HgGI1imC1o2BBo51TgZNJjfjA8u4shvRDd5PBQ0hq7ihNf6RrJPn0l1CRS6QbJQAM5ELSzvxAggtqC_sl2-pU1; gequbao_session=eyJpdiI6IlJaWGNSVGw1YVh6WVB2SXpBMkFPaEE9PSIsInZhbHVlIjoiaUcvVVVUdlArWUNoRWRCY054ZVpnYXhkdWFERWtCK2FOQXlzTG82YWhXZjZoREVCZHJaSFordVJTTUdPWWxCU08wd2xzSmRHWlo5dDE5aW9ES1VrMUtSZ0MyZ1hydUxMR0doZUw3cVYrdTUrcUF4STNqU0o0WVAzckV1eENWYnkiLCJtYWMiOiI4MWJiYjc5ZDA3Y2NlZmY1ZWU4ZjgyN2MwMTQyMTk1MGNkYmRjNzg1Zjk5NmUwYmE0ODUxODNiYTZiMTdiMTczIiwidGFnIjoiIn0%3D";
 
 // 请求频率控制与缓存配置
 const MIN_REQUEST_INTERVAL_MS = 1500;
 const SEARCH_CACHE_TTL_MS = 5 * 60 * 1000;
 const PAGE_CACHE_TTL_MS = 5 * 60 * 1000;
+const LIST_CACHE_TTL_MS = 30 * 60 * 1000;
 const MEDIA_CACHE_TTL_MS = 4 * 60 * 1000;
-const MAX_CACHE_SIZE = 100;
+const MAX_CACHE_SIZE = 200;
+const IMPORT_PLAYLIST_MAX_PAGES = 10;
+
+// 排行榜/推荐页路径
+const TOP_LIST_PATHS = {
+    "week-download": "/top/week-download",
+    "hot-music": "/hot-music",
+};
 
 let requestQueue = Promise.resolve();
 let lastRequestTime = 0;
 
 const searchCache = new Map();
 const pageCache = new Map();
+const listCache = new Map();
 const mediaCache = new Map();
 const inFlightRequests = new Map();
 
@@ -155,6 +164,94 @@ function mergeCookies(baseCookie, extraCookie) {
         .join("; ");
 }
 
+/**
+ * 从列表页/搜索页/专题页中提取歌曲行。
+ * 兼容三种行格式：
+ *  - 搜索页：标题 \n - \n 歌手
+ *  - 榜单页：标题 \n - 歌手
+ *  - 专题页：序号 \n 标题 \n 歌手
+ */
+function parseMusicList($, scopeSelector) {
+    const root = scopeSelector ? $(scopeSelector) : $.root();
+    const seen = new Set();
+    const list = [];
+
+    root.find('a[href^="/music/"]').each((_, el) => {
+        const $el = $(el);
+        const href = $el.attr("href") || "";
+        const idMatch = href.match(/\/music\/(\d+)/);
+        if (!idMatch) {
+            return;
+        }
+        const id = idMatch[1];
+        const rawText = $el.text() || "";
+        const lines = rawText
+            .split("\n")
+            .map((s) => s.trim())
+            .filter(Boolean);
+        const joined = lines.join(" ");
+        if (!joined || joined.includes("播放&下载")) {
+            return;
+        }
+
+        let title = "";
+        let artist = "";
+
+        if (lines.length >= 3 && lines[1] === "-") {
+            // 标题 - 歌手
+            title = lines[0];
+            artist = lines.slice(2).join(" ");
+        } else if (lines.length >= 3 && /^\d{1,3}$/.test(lines[0])) {
+            // 序号 标题 歌手（专题页）
+            title = lines[1];
+            artist = lines.slice(2).join(" ");
+        } else if (lines.length >= 2) {
+            title = lines[0];
+            artist = lines.slice(1).join(" ");
+        } else {
+            return;
+        }
+
+        artist = artist.replace(/^-\s*/, "");
+        const sepIdx = joined.lastIndexOf(" - ");
+        if (!artist && sepIdx !== -1) {
+            title = joined.slice(0, sepIdx).trim();
+            artist = joined.slice(sepIdx + 3).trim();
+        }
+
+        title = (title || "").trim();
+        artist = (artist || "").trim() || "未知歌手";
+        if (!title || seen.has(id)) {
+            return;
+        }
+
+        seen.add(id);
+        list.push({
+            id,
+            title,
+            artist,
+        });
+    });
+
+    return list;
+}
+
+/** 列表页是否存在比 page 更大的分页 */
+function hasNextPage($) {
+    let maxPage = 1;
+    $('a[href*="page="]').each((_, el) => {
+        const href = $(el).attr("href") || "";
+        const m = href.match(/[?&]page=(\d+)/);
+        if (m) {
+            const n = Number(m[1]);
+            if (n > maxPage) {
+                maxPage = n;
+            }
+        }
+    });
+    return maxPage > 1;
+}
+
 async function fetchMusicPage(id) {
     const cacheKey = String(id);
     const cached = getCache(pageCache, cacheKey);
@@ -185,6 +282,48 @@ async function fetchMusicPage(id) {
                 : "";
             const result = { appData, rawLrc, setCookies, url };
             setCache(pageCache, cacheKey, result, PAGE_CACHE_TTL_MS);
+            return result;
+        })
+    );
+}
+
+/**
+ * 抓取榜单/推荐/专题等列表页（30 分钟缓存）
+ * @returns { musicList, hasNext, heading }
+ */
+async function fetchListPage(path, page) {
+    const cacheKey = `${path}|${page}`;
+    const cached = getCache(listCache, cacheKey);
+    if (cached) {
+        return cached;
+    }
+
+    return dedupe(`list:${cacheKey}`, () =>
+        scheduleRequest(async () => {
+            const cachedAgain = getCache(listCache, cacheKey);
+            if (cachedAgain) {
+                return cachedAgain;
+            }
+
+            const url =
+                page > 1 ? `${BASE_URL}${path}?page=${page}` : `${BASE_URL}${path}`;
+            const res = await axios.get(url, {
+                headers: buildHeaders({
+                    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                }),
+                timeout: 15000,
+            });
+            const html = typeof res.data === "string" ? res.data : "";
+            const $ = cheerio.load(html);
+            // 专题页主列表在 #topic-song-list 中，限定作用域避免混入推荐区块
+            const isTopic = /^\/topic\//.test(path);
+            const scope = isTopic && $("#topic-song-list").length ? "#topic-song-list" : undefined;
+            const result = {
+                musicList: parseMusicList($, scope),
+                hasNext: hasNextPage($),
+                heading: $("h1").first().text().trim() || $("h5").first().text().trim() || "",
+            };
+            setCache(listCache, cacheKey, result, LIST_CACHE_TTL_MS);
             return result;
         })
     );
@@ -223,42 +362,9 @@ async function search(query, page, type) {
             });
             const html = typeof res.data === "string" ? res.data : "";
             const $ = cheerio.load(html);
-
-            const seen = new Set();
-            const list = [];
-
-            $('a[href^="/music/"]').each((_, el) => {
-                const $el = $(el);
-                const href = $el.attr("href") || "";
-                const idMatch = href.match(/^\/music\/(\d+)/);
-                if (!idMatch) {
-                    return;
-                }
-                const id = idMatch[1];
-                const rawText = $el.text().replace(/\s+/g, " ").trim();
-                if (!rawText || rawText.includes("播放&下载") || seen.has(id)) {
-                    return;
-                }
-
-                let title = rawText;
-                let artist = "未知歌手";
-                const sepIdx = rawText.lastIndexOf(" - ");
-                if (sepIdx !== -1) {
-                    title = rawText.slice(0, sepIdx).trim();
-                    artist = rawText.slice(sepIdx + 3).trim() || "未知歌手";
-                }
-
-                if (!title) {
-                    return;
-                }
-                seen.add(id);
-                list.push({
-                    id,
-                    title,
-                    artist,
-                });
-            });
-
+            // 排除「猜你想找」等推荐区块，只保留主结果列表
+            $("#guess-musics-list").remove();
+            const list = parseMusicList($);
             setCache(searchCache, normalizedQuery, list, SEARCH_CACHE_TTL_MS);
             return list;
         })
@@ -268,6 +374,96 @@ async function search(query, page, type) {
         isEnd: true,
         data,
     };
+}
+
+async function getTopLists() {
+    return [
+        {
+            title: "排行榜",
+            data: [
+                {
+                    id: "week-download",
+                    title: "周下载榜",
+                    path: TOP_LIST_PATHS["week-download"],
+                },
+            ],
+        },
+        {
+            title: "推荐",
+            data: [
+                {
+                    id: "hot-music",
+                    title: "热门推荐歌曲",
+                    path: TOP_LIST_PATHS["hot-music"],
+                },
+            ],
+        },
+    ];
+}
+
+async function getTopListDetail(topListItem, page) {
+    const path = (topListItem && (topListItem.path || TOP_LIST_PATHS[topListItem.id])) || "";
+    if (!path) {
+        return { isEnd: true, musicList: [] };
+    }
+    const result = await fetchListPage(path, page);
+    const res = {
+        isEnd: !result.hasNext,
+        musicList: result.musicList,
+    };
+    if (page === 1 && result.heading) {
+        res.topListItem = {
+            ...topListItem,
+            title: result.heading,
+        };
+    }
+    return res;
+}
+
+async function getPlaylistInfo(playlistItem, page) {
+    const path = playlistItem && playlistItem.path;
+    if (!path || !/^\/topic\//.test(path)) {
+        return { isEnd: true, musicList: [] };
+    }
+    const result = await fetchListPage(path, page);
+    const res = {
+        isEnd: !result.hasNext,
+        musicList: result.musicList,
+    };
+    if (page === 1) {
+        res.playlistItem = {
+            ...playlistItem,
+            title: result.heading || playlistItem.title,
+        };
+    }
+    return res;
+}
+
+async function importPlaylist(urlLike) {
+    const match = String(urlLike || "").match(/gequbao\.com(\/topic\/[a-z0-9-]+)/i);
+    if (!match) {
+        throw new Error("无法识别歌曲宝专题链接，请提供形如 https://www.gequbao.com/topic/zhoujielun-3q7t5h 的链接");
+    }
+    const path = match[1];
+    const all = [];
+    const seen = new Set();
+    let page = 1;
+    for (; page <= IMPORT_PLAYLIST_MAX_PAGES; page += 1) {
+        const result = await fetchListPage(path, page);
+        for (const item of result.musicList) {
+            if (!seen.has(item.id)) {
+                seen.add(item.id);
+                all.push(item);
+            }
+        }
+        if (!result.hasNext) {
+            break;
+        }
+    }
+    if (!all.length) {
+        throw new Error("该专题下未找到歌曲");
+    }
+    return all;
 }
 
 async function getMusicInfo(musicItem) {
@@ -385,9 +581,10 @@ async function importMusicItem(urlLike) {
 
 module.exports = {
     platform: "歌曲宝",
-    version: "0.0.3",
+    version: "0.0.5",
     author: "小趴菜",
-    description: "歌曲宝（gequbao.com）音乐与歌词插件，内置串行限流与缓存。如遇 403 验证，请在插件设置中更新浏览器 Cookie（含 cf_clearance）及对应 User-Agent。",
+    description:
+        "歌曲宝（gequbao.com）插件：搜索音乐/歌词、周下载榜、热门推荐、专题歌单导入。内置串行限流与缓存以防封禁；如遇 403 请在插件设置中更新浏览器 Cookie（含 cf_clearance）与 User-Agent。",
     srcUrl: "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/gequbao/index.js",
     supportedSearchType: ["music", "lyric"],
     userVariables: [
@@ -404,8 +601,13 @@ module.exports = {
     ],
     hints: {
         importMusicItem: ["请输入歌曲宝单曲链接，如 https://www.gequbao.com/music/4188"],
+        importPlaylist: ["请输入歌曲宝专题链接，如 https://www.gequbao.com/topic/zhoujielun-3q7t5h"],
     },
     search,
+    getTopLists,
+    getTopListDetail,
+    getPlaylistInfo,
+    importPlaylist,
     getMusicInfo,
     getLyric,
     getMediaSource,
