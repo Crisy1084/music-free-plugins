@@ -117,7 +117,10 @@ async function searchQQ(kw, page) {
             ? data
             : Array.isArray(data && data.data)
               ? data.data
-              : [];
+              : null;
+        if (list === null) {
+            throw new Error("音乐广场: QQ 搜索返回异常");
+        }
         cacheEntry = setCache(`qq|${kw}`, {
             list: list
                 .filter((it) => it && it.song_mid)
