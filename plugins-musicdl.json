@@ -1,0 +1,134 @@
+{
+  "plugins": [
+    {
+      "name": "Audius",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/audius/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "JioSaavn",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/jiosaavn/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "维基共享",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/wikimediacommons/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "Jamendo",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/jamendo/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/soundcloud/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "ccMixter",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/ccmixter/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "StreetVoice",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/streetvoice/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "波点音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/bodian/index.js",
+      "version": "0.0.2"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/spotify/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/youtube/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/netease/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "5sing",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/fivesing/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "B站音频",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/bilibili/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "酷狗",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/kugou/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/qq/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/migu/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/kuwo/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "千千音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/qianqian/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "AppleMusic",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/apple/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Deezer",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/deezer/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Qobuz",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/qobuz/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "MOOV",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/moov/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "JOOX",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/joox/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "汽水音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/soda/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "FMA",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/fma/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "OpenGameArt",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/musicdl/opengameart/index.js",
+      "version": "0.0.1"
+    }
+  ]
+}
