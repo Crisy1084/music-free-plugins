@@ -23,10 +23,9 @@ MusicFree 插件 = 平台官方搜索 + LX 桥取源
 
 - `<源名>/<平台名>/index.js` — 生成的自包含单文件插件(每个约 100KB,含内嵌 LX 脚本+桥+搜索)
 - `<源名>/readme.md` — 该源实测存活平台
-- `sources/` — 原始 LX 脚本存档
 - `plugins-lx.json` — 全部 47 个插件的安装清单
-- `lx-runtime.js` / `platforms.js` / `generate.js` — 桥、搜索、生成器
-- `probe.js` / `matrix.js` / `test-plugin.js` / `finalize.js` — 探测/矩阵/端到端测试/批量收官工具
+- 工具链集中在上层 `scripts/`:probe(探测)/matrix(取链矩阵)/finalize(批量收官)/generate-lx(单源生成)/test-plugin(端到端验证),桥与搜索实现在 `scripts/lx-runtime.js`、`scripts/platforms.js`
+- 原始 LX 脚本按收录日期存档于 `../sources/lx-source-YYYYMMDD/`(死源只存档不生成)
 
 ## 实测结果(2026-12-15)
 
@@ -59,11 +58,13 @@ MusicFree 插件 = 平台官方搜索 + LX 桥取源
 
 ```bash
 # 1. 探测/boot 是否成功、声明了哪些平台
-node probe.js <LX脚本路径>
+node scripts/probe.js <LX脚本路径>
 # 2. 全平台真实取链测试
-node matrix.js <LX脚本路径>
+node scripts/matrix.js <LX脚本路径>
 # 3. 把结果追加进 /tmp/lx_matrix_result.txt 后重新收官
-node finalize.js        # 或先 node generate.js <脚本> <源名> 单独生成
+node scripts/finalize.js     # 或先 node scripts/generate-lx.js <脚本> <源名> 单独生成
 # 4. 端到端验证生成的插件
-node test-plugin.js <源名>/<平台名>/index.js
+node scripts/test-plugin.js <源名>/<平台名>/index.js
 ```
+
+新脚本先存档到 `../sources/lx-source-<当日YYYYMMDD>/`(无同名目录则新建)再走上述流程。

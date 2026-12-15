@@ -31,14 +31,9 @@
       "version": "20261103"
     },
     {
-      "name": "阿里云盘",
-      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/aliyundrive/index.js",
-      "version": "20261103"
-    },
-    {
-      "name": "酷歌词",
-      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/lyricku/index.js",
-      "version": "0.2.0"
+      "name": "碳酸歌词",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/lyrictansuan/index.js",
+      "version": "2.0.0"
     },
     {
       "name": "歌词网",
@@ -49,11 +44,6 @@
       "name": "歌词千寻",
       "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/lyricsearch/index.js",
       "version": "0.2.0"
-    },
-    {
-      "name": "音乐广场",
-      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/dist/musicsquare/index.js",
-      "version": "0.0.1"
     }
   ]
 }

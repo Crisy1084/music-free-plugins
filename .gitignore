@@ -7,3 +7,6 @@ temp*
 /.idea/google-java-format.xml
 /.idea/modules.xml
 /.idea/vcs.xml
+.DS_Store
+plugins-local.json
+plugins-*-local.json

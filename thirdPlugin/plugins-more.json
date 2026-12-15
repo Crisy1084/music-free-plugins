@@ -1,0 +1,69 @@
+{
+  "plugins": [
+    {
+      "name": "Audiomack",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/audiomack/index.js",
+      "version": "1.0"
+    },
+    {
+      "name": "快手",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/kuaishou/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "5sing",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/5sing/index.js",
+      "version": "0.1.2"
+    },
+    {
+      "name": "猫耳FM",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/maoerfm/index.js",
+      "version": "0.1.4"
+    },
+    {
+      "name": "Navidrome",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/navidrome/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "千千音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/qianqian/index.js",
+      "version": "0.1.3"
+    },
+    {
+      "name": "全民K歌",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/qmkg/index.js",
+      "version": "0.1.1"
+    },
+    {
+      "name": "WebDAV",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/webdav/index.js",
+      "version": "0.0.0"
+    },
+    {
+      "name": "喜马拉雅",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/xmly/index.js",
+      "version": "0.1.6"
+    },
+    {
+      "name": "音悦台",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/yinyuetai/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/youtube/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "阿里云盘",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/aliyundrive/index.js",
+      "version": "20261103"
+    },
+    {
+      "name": "音乐广场",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/thirdPlugin/musicsquare/index.js",
+      "version": "0.0.1"
+    }
+  ]
+}
