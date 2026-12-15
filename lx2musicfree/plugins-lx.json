@@ -1,0 +1,239 @@
+{
+  "plugins": [
+    {
+      "name": "椰子音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "椰子音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "椰子音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "椰子音源-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A4%B0%E5%AD%90%E9%9F%B3%E6%BA%90/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星尘音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E5%B0%98%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星尘音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E5%B0%98%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星尘音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E5%B0%98%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星尘音源-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E5%B0%98%E9%9F%B3%E6%BA%90/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星尘音源-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E5%B0%98%E9%9F%B3%E6%BA%90/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "轻量音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E8%BD%BB%E9%87%8F%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "轻量音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E8%BD%BB%E9%87%8F%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HelloWorld-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HelloWorld/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HelloWorld-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HelloWorld/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HYWmusic公益版-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HYWmusic%E5%85%AC%E7%9B%8A%E7%89%88/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HYWmusic公益版-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HYWmusic%E5%85%AC%E7%9B%8A%E7%89%88/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HYWmusic公益版-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HYWmusic%E5%85%AC%E7%9B%8A%E7%89%88/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HYWmusic公益版-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HYWmusic%E5%85%AC%E7%9B%8A%E7%89%88/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "K×H音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/K%C3%97H%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "K×H音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/K%C3%97H%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HeiMusic-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HeiMusic/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HeiMusic-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HeiMusic/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "HeiMusic-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/HeiMusic/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Fish音乐-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Fish%E9%9F%B3%E4%B9%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Fish音乐-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Fish%E9%9F%B3%E4%B9%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Fish音乐-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Fish%E9%9F%B3%E4%B9%90/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Fish音乐-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Fish%E9%9F%B3%E4%B9%90/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Aya模板-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Aya%E6%A8%A1%E6%9D%BF/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "Aya模板-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Aya%E6%A8%A1%E6%9D%BF/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "杰翔聚合音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "杰翔聚合音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "杰翔聚合音源-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "栖弦音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A0%96%E5%BC%A6%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "栖弦音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A0%96%E5%BC%A6%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "栖弦音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A0%96%E5%BC%A6%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "栖弦音源-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A0%96%E5%BC%A6%E9%9F%B3%E6%BA%90/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "栖弦音源-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%A0%96%E5%BC%A6%E9%9F%B3%E6%BA%90/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "安妮独家音源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "安妮独家音源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "安妮独家音源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "安妮独家音源-QQ音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90/QQ%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "玉宁熙Pro-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E7%8E%89%E5%AE%81%E7%86%99Pro/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "玉宁熙Pro-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E7%8E%89%E5%AE%81%E7%86%99Pro/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星海音乐源-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星海音乐源-酷狗音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星海音乐源-网易云音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "星海音乐源-咪咕音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%98%9F%E6%B5%B7%E9%9F%B3%E4%B9%90%E6%BA%90/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    },
+    {
+      "name": "次惜Animemusic-酷我音乐",
+      "url": "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/%E6%AC%A1%E6%83%9CAnimemusic/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+      "version": "0.0.1"
+    }
+  ]
+}

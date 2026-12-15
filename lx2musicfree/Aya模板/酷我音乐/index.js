@@ -1,0 +1,1013 @@
+/**
+ * Aya模板-酷我音乐 v0.0.1
+ * 由 lx2musicfree 生成:2026-12-15
+ * LX 音源:aya `https://t.me/aya_app_tool` vv1.0.2 作者:aya `https://t.me/aya_app_tool`
+ * 搜索:酷我音乐官方接口;取源:LX 脚本(Aya模板)
+ */
+"use strict";
+
+var LX_SCRIPT = "/*!\n * @name aya `https://t.me/aya_app_tool`\n * @description aya `https://t.me/aya_app_tool`\n * @version v1.0.2\n * @author aya `https://t.me/aya_app_tool`\n * 最后更新 2026.10.22\n * 支持平台 网易,咪咕,酷我,酷狗 [汽水需填密钥]\n */\n\n// ===================== 配置区 =====================\nconst YuNingXi = 'sk-8280ec03a***************************'; // 平台密钥，tx、汽水共用！必填！\n//填写密钥才可以使用TX和汽水\n//https://api2.vsaa.cn/user/register\n//使用方法： 上面链接注册→注册账号后登陆→在令牌管理中添加令牌→点击确定后→\n// →找你的专属令牌 (https://api2.vsaa.cn/user/register)复制填入aya模板_v1.0.2.js音源对应的sk-位置即可。\n// （万象积分，签到可领！）\n\nconst CACHE_TTL = 1000 * 60 * 20; // 缓存20分钟\nconst DEV_LOG = true; // 日志开关（生产环境建议关闭）\n\n\n//\nvar iｉl='jsjiami.cn.v7';const Il1ilIll=ilii1Ili;(function(liiIIll,lI11llli,lIIll,Ii111l1I,ilIIlIii,I1I111l1,Il1I1lI1){return liiIIll=liiIIll>>0x4,I1I111l1='hs',Il1I1lI1='hs',function(l11llI11,Il11liil,liI1ill1,i111lill,liiliI11){const IIIl1I1I=ilii1Ili;i111lill='tfi',I1I111l1=i111lill+I1I111l1,liiliI11='up',Il1I1lI1+=liiliI11,I1I111l1=liI1ill1(I1I111l1),Il1I1lI1=liI1ill1(Il1I1lI1),liI1ill1=0x0;const i1IiIIl1=l11llI11();while(!![]&&--Ii111l1I+Il11liil){try{i111lill=-parseInt(IIIl1I1I(0x334,'k^MK'))/0x1+parseInt(IIIl1I1I(0x3fd,'nfUT'))/0x2+-parseInt(IIIl1I1I(0x2a3,'3UQY'))/0x3*(parseInt(IIIl1I1I(0x417,'p])#'))/0x4)+parseInt(IIIl1I1I(0x33f,'BwAn'))/0x5*(-parseInt(IIIl1I1I(0x446,'8HlT'))/0x6)+-parseInt(IIIl1I1I(0x24b,'U34Z'))/0x7*(parseInt(IIIl1I1I(0x228,'xQ%A'))/0x8)+-parseInt(IIIl1I1I(0x409,'SBbl'))/0x9*(parseInt(IIIl1I1I(0x290,'p6Sf'))/0xa)+-parseInt(IIIl1I1I(0x40d,'fQBi'))/0xb*(-parseInt(IIIl1I1I(0x2d9,'^zlC'))/0xc);}catch(lliIIiiI){i111lill=liI1ill1;}finally{liiliI11=i1IiIIl1[I1I111l1]();if(liiIIll<=Ii111l1I)liI1ill1?ilIIlIii?i111lill=liiliI11:ilIIlIii=liiliI11:liI1ill1=liiliI11;else{if(liI1ill1==ilIIlIii['replace'](/[puBLNtlfTRGSWqAFYeQhw=]/g,'')){if(i111lill===Il11liil){i1IiIIl1['un'+I1I111l1](liiliI11);break;}i1IiIIl1[Il1I1lI1](liiliI11);}}}}}(lIIll,lI11llli,function(i1i1iili,ili1IIi1,li1i1lI,lIII1I1I,II1IIIi1,illiIll,i111I1i){return ili1IIi1='\\x73\\x70\\x6c\\x69\\x74',i1i1iili=arguments[0x0],i1i1iili=i1i1iili[ili1IIi1](''),li1i1lI=`\\x72\\x65\\x76\\x65\\x72\\x73\\x65`,i1i1iili=i1i1iili[li1i1lI]('\\x76'),lIII1I1I=`\\x6a\\x6f\\x69\\x6e`,(0x749c66,i1i1iili[lIII1I1I](''));});}(0xc70,0x66147,I1IIlI1i,0xc9),I1IIlI1i)&&(iｉl=0x1f34);const ili1IIil=(function(){const iI1lllii=ilii1Ili,Ili11li={'pGOrU':function(liIiiIll,iii1lIIi){return liIiiIll===iii1lIIi;},'LvaRi':iI1lllii(0x1eb,'96!B')};let illliIi1=!![];return function(II11ilii,I1ilIi1l){const i1IIiiIi=iI1lllii;if(Ili11li[i1IIiiIi(0x22c,'T4n)')](Ili11li[i1IIiiIi(0x3af,'[jJp')],Ili11li[i1IIiiIi(0x250,'p])#')])){const ll1iii1I=illliIi1?function(){const I1il1lIi=i1IIiiIi;if(I1ilIi1l){const liIIIi=I1ilIi1l[I1il1lIi(0x1e6,'96!B')](II11ilii,arguments);return I1ilIi1l=null,liIIIi;}}:function(){};return illliIi1=![],ll1iii1I;}else l1l1Ili1=l1II1Il[i1IIiiIi(0x433,'^Qts')][i1IIiiIi(0x3d7,'I$TL')];};}()),i1I1l1Ii=ili1IIil(this,function(){const iIi11Ili=ilii1Ili,iiIll1l1={'vwcgR':iIi11Ili(0x3d5,'[sVq')};return i1I1l1Ii[iIi11Ili(0x39b,'T4n)')]()[iIi11Ili(0x325,'OXq9')](iiIll1l1[iIi11Ili(0x24d,'cQ&$')])[iIi11Ili(0x1db,'p])#')]()[iIi11Ili(0x2c1,'0*r@')](i1I1l1Ii)[iIi11Ili(0x40a,'cQ&$')](iiIll1l1[iIi11Ili(0x377,'*q&)')]);});function ilii1Ili(_0x3c5534,_0x381d1d){const _0x143a14=I1IIlI1i();return ilii1Ili=function(_0xaee5fd,_0xf3d3ff){_0xaee5fd=_0xaee5fd-0x1ba;let _0x5bce95=_0x143a14[_0xaee5fd];if(ilii1Ili['xZjzPu']===undefined){var _0x5121b6=function(_0x1a0226){const _0x7228ed='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0xa95d62='',_0x541c41='',_0x3b9787=_0xa95d62+_0x5121b6;for(let _0x8f9f5b=0x0,_0x111087,_0x1816c6,_0x5ed0c4=0x0;_0x1816c6=_0x1a0226['charAt'](_0x5ed0c4++);~_0x1816c6&&(_0x111087=_0x8f9f5b%0x4?_0x111087*0x40+_0x1816c6:_0x1816c6,_0x8f9f5b++%0x4)?_0xa95d62+=_0x3b9787['charCodeAt'](_0x5ed0c4+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x111087>>(-0x2*_0x8f9f5b&0x6)):_0x8f9f5b:0x0){_0x1816c6=_0x7228ed['indexOf'](_0x1816c6);}for(let _0x2e4c9f=0x0,_0x145ee4=_0xa95d62['length'];_0x2e4c9f<_0x145ee4;_0x2e4c9f++){_0x541c41+='%'+('00'+_0xa95d62['charCodeAt'](_0x2e4c9f)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x541c41);};const _0x42cba7=function(_0x1f8556,_0x161de0){let _0x2cfcc2=[],_0x448df6=0x0,_0x3f85a9,_0x31d25f='';_0x1f8556=_0x5121b6(_0x1f8556);let _0x546cc7;for(_0x546cc7=0x0;_0x546cc7<0x100;_0x546cc7++){_0x2cfcc2[_0x546cc7]=_0x546cc7;}for(_0x546cc7=0x0;_0x546cc7<0x100;_0x546cc7++){_0x448df6=(_0x448df6+_0x2cfcc2[_0x546cc7]+_0x161de0['charCodeAt'](_0x546cc7%_0x161de0['length']))%0x100,_0x3f85a9=_0x2cfcc2[_0x546cc7],_0x2cfcc2[_0x546cc7]=_0x2cfcc2[_0x448df6],_0x2cfcc2[_0x448df6]=_0x3f85a9;}_0x546cc7=0x0,_0x448df6=0x0;for(let _0x25abfb=0x0;_0x25abfb<_0x1f8556['length'];_0x25abfb++){_0x546cc7=(_0x546cc7+0x1)%0x100,_0x448df6=(_0x448df6+_0x2cfcc2[_0x546cc7])%0x100,_0x3f85a9=_0x2cfcc2[_0x546cc7],_0x2cfcc2[_0x546cc7]=_0x2cfcc2[_0x448df6],_0x2cfcc2[_0x448df6]=_0x3f85a9,_0x31d25f+=String['fromCharCode'](_0x1f8556['charCodeAt'](_0x25abfb)^_0x2cfcc2[(_0x2cfcc2[_0x546cc7]+_0x2cfcc2[_0x448df6])%0x100]);}return _0x31d25f;};ilii1Ili['lBBCHr']=_0x42cba7,_0x3c5534=arguments,ilii1Ili['xZjzPu']=!![];}const _0x35bf9a=_0x143a14[0x0],_0x42f9f7=_0xaee5fd+_0x35bf9a,_0x1a8325=_0x3c5534[_0x42f9f7];if(!_0x1a8325){if(ilii1Ili['bkzTQW']===undefined){const _0x3e7123=function(_0x210153){this['OXoYrK']=_0x210153,this['RTcTTb']=[0x1,0x0,0x0],this['WRGwkN']=function(){return'newState';},this['ZcYCxz']='\\x5cw+\\x20*\\x5c(\\x5c)\\x20*{\\x5cw+\\x20*',this['dKEXIl']='[\\x27|\\x22].+[\\x27|\\x22];?\\x20*}';};_0x3e7123['prototype']['sMpEGi']=function(){const _0x49ffef=new RegExp(this['ZcYCxz']+this['dKEXIl']),_0x11e226=_0x49ffef['test'](this['WRGwkN']['toString']())?--this['RTcTTb'][0x1]:--this['RTcTTb'][0x0];return this['JlsPbw'](_0x11e226);},_0x3e7123['prototype']['JlsPbw']=function(_0x1b4d9d){if(!Boolean(~_0x1b4d9d))return _0x1b4d9d;return this['GtAfAb'](this['OXoYrK']);},_0x3e7123['prototype']['GtAfAb']=function(_0xbf2a2f){for(let _0x5156bc=0x0,_0x3fa87f=this['RTcTTb']['length'];_0x5156bc<_0x3fa87f;_0x5156bc++){this['RTcTTb']['push'](Math['round'](Math['random']())),_0x3fa87f=this['RTcTTb']['length'];}return _0xbf2a2f(this['RTcTTb'][0x0]);},new _0x3e7123(ilii1Ili)['sMpEGi'](),ilii1Ili['bkzTQW']=!![];}_0x5bce95=ilii1Ili['lBBCHr'](_0x5bce95,_0xf3d3ff),_0x3c5534[_0x42f9f7]=_0x5bce95;}else _0x5bce95=_0x1a8325;return _0x5bce95;},ilii1Ili(_0x3c5534,_0x381d1d);}function I1IIlI1i(){const iiilI11i=(function(){return[...[iｉl,'ljGAsejhwLifaTBmTSip.uRcqtnNeW.FQvGYf7q==','bbhcUW','k3rqWPaYc8oWWP0','W5xcKSoGimo2','W5LBgtBcRJdcLa','W7tdNcmwmq','W5Wrf108','W6XXWQm4wG','WRpcKHzYW4hcOW','kc7dHhOvWRbYWRS','ASkLbJpdOc9+WRW','W4qZW5VdMmkh','WPhcLNpcK8oSi8omWOe+WQjJuJtcQmkeWPGyWRO','W4W5WOVcO2pcV8oQk2ZcO8kQ','D37cVCo9WRNdUmoo','c3lcJeXz','BoE8JowSG+wsTEs7GCk3','W5GdW63dG8olvmkrWR/dVY0','FSk2j2e','nL/cOZ3dLr4ZWQVdNrmAWR4','WPjwcZBcP2O','W4lcP+AoQUwnNUs5J+wkK+MvLUISImoLW4GLWQhdL8o/W51PDq','W6xdIbtdVa0','dYK9cuq','Amk/b0ZcIq','imoBW4GmtW','BmoMfmkpWP4wgwtdTG','AvSMWPhcSeRdSSktneXBfhxdHCkQW6NcReCzlh/dKSkOW7qlwL4TW73cKfZdQL/cVfSdWP0/a2ddKSoscNNcU8kxcSoUWRDZvmkmWPT0W63dVNK','W6tcMqtcK8oZ','lEMfRoEjTmkZk+wSQEAvMUw/K+w5VowVLoIYUU+/Oq','W6u8iNFcNa','ySotW6hcNLi','5QkZ5RI76AQY5RMaW6aAWQeLWOtdTGVdUrGHWO7dT2vXtmozmW','W518jddcLG','ybpdSMNcIfq','W6JcRSoTjSoi','DG3dPJ0t','t0ZcSSoF','ySklhCkmkmkwW7rgW5i','ECosW5BcJ1hdKq','mUwtR+wtH+ApG+wpLEwnI+wKKEwsLow6HCkW','WOTMWR3cO33cK8o8la','WR7cVmkfW7xcIq','ncNdR8oZWRFdVa','pfGTWOFPIQhMNBVPLRRORiL1ruasB8oPWQhdOSoI','lchdVCo0WOe','W5pdNG/dPde','W40Rn0q','v1DeWRrubmoz6l2k5zQ25y+n5AEZWRq4jmoz','576e5PIZ5lIy5Q+N5PMpW7tdMos7UUwSRowDPG','W60QW7tdJSkD','W7VcKCovlSoO','rSoOqSkcka93EW4mluldLCopDSo9','WRXoW6/dHa','t0FcUmoF','jmojDgjh','lIOHFKrMW4JPN47KUPVMJA7LJjpORRdMSjtLPAxOT7FVVii','5A6V6zoG5QgU5B2P5Qcx6AMy6yoa6l6E77YD5BsF5zoU55EgCu/PNltKURJJG7VMSR7MSPxPNPtKUyZMUze','W4ldLbS1oGP8','5P6C552y6zwV6k6/','W618btlcOq','W6KNWQVcUeu','W7qKcgm3Bmojla','mrhdLSoGW5a','bSk1W60B','6yAP54IK6kAg5P6w5AAv6lE077Yw5Q+A5PQtW7xdL8kybUs4H+wTN+wDUa','W5uWW6FdICk0','jWFdLSoZWRS','BmoqwSomzmosWRylW4rTq8ow','W7yGWOVcQ3a','FSoBDG','qsVdJti','W6lcRq7cV8o+','W4mQW4ddOa','exRcQNL1','WRFcOuW','dHRdTW','j14UWO7cSeO','W7G1W5ChmG','44ci5zgW5zot44ctWPVcMSozW5fjW5BcNmkO5lUB56Mz77Yn5PAa5Rg06kYy5Rc55Pgz5PsU5O+75y6X','W5/cU8ordmoF','DSo/WPdcICkY','fZNdPmo5W7C','C8k5mG','6ysY54I06z6p5lUm','A8kYhHpdHG','W5tcGuRdUWm','W7KOW6ZcJIO','EmkAoZxdHW','BCotW4K','mZ7dQq','W5S4W6ZcNXtdHmooidW','W73dTCkwsW','W5KRmvBcKa','W5zrdJW','jSojv1na','W7euW6ZdU8k0','WQbuWRJdMa','nSovW4C5','kCkBuCoXEmoPd8kTW7msWRBcI8kuWRrRa2BcJCkMWQm','cSoUBh9Q','W5W4lW','vvzmWRG','cW3cUmoa','t0Ts','oMLXWOCVbSo7','mu/cNfH3sCkh','eHyvWR4','F3/cVmkIW6hcVSkWxsjJjbe','W5auW5hdQCka','lsFdUK80','bvzxWRav','e8kYWO5JW7i','j8kjD8kUhhq','jmoTzhPP','W4G1W4y','aCkUWOb/W6VcSvO','ottcHCoOxG','W6/dQ8kqssK','oWldLfWn','w3iXifJcO8k/dq','lYtdTNWeWRe','W74dW7VdGmkhCSky','WOPuW7ddM8oyW44','BqflWR7dUmogW7RdGW','umoDWQVcP8kG','nSkrWQnlWQVcQw/PN6hKUyxMJypLJ4hMLyZLJyFNLjdLNydLNOK','rSo4g8k5WO7cLXW','W7pcTCoZ','ds7dSgSH','WROhWPquWQi','WRHvW7RdGSoEW6JdRSkB','drpdLmoSW48','W7jfWOCzAa','WQldHZZcJ2vgdCk/WPZdId8','yCoRxmkvgG','WRdcGbnRW6u','cmkmbSo1yCo2b8oHW6ToW6pdMSojWOzXgs3cLmoJW6zhW6lcKsxdGSkTdSoximkNWO0ZWObBzvFcVSo0CGfuW6DpWR9asCkcW6DDWO5YWQHLWPLHWOGrW77cTCkMW6ZcUmkGv8oYfSo2omotdSo9W6ddP8o+rSoeW41XdqPTW6pcTwjWASk3ctNdQCkpW4tcQdNcPmkvWOFcOmk8W7a5FCkYWQldOCkI','W7hcMwVdHa','xSkTe1JcGq','qmoXWPBcU8kKWQ/dHJ4','W4OLj0a','bq3cUW','WOiIWQ8+WP8','dNzOWRaL','kmkgd8oVBmo9aW','W5aKW6ZcOty','WQ3cVu7cPSok','W4mrW6tdVmko','5Rgi5RgT6z2x5lIp5RoK5P2p5y6e55wr5PcG5Pwe6zoA5O6/','itSpsaC','W5NcICoupmo5','amk2W7u7zW','572i5PQB5lUH6zYz5lQO','6ysR5OIH5Q2r5PIkW73dIEs6VowVO+wEJW','W6WscgJcUa','WOVcIGfNW4m','5zo65zcS5OYd5y655PE45z6o56omW6hdRdxdQ+AtU+AwQ+wDLowEQq','bY9RW7JdNmoA','q1WqWP/cLa','hIddGKGd','c3/cVeb3','utJdKd4','BCopW47cIfNdIfjpW5JdPqhdTq','kHJdP2e/','W7pdTCk7xJ8','5zgB5zog5O2d5y6n5B+w5BQHA8kgDs/dLXW','W6JdPSkEAd8','W4BcJ2FdSW8','g27dKmkhAmoWxmk9','W4a5aLFcH1Lr','cmkRWPbVW7u','ESooWQJcLCk/','g1/dLSkkxG','W4a+bKNcLa','bxGHWRlcRa','W5uiW6tdS8kT','wZZdNd0Z','jYZdLCo4W44','drddOCogW4f9','fNlcHKDE','W7/dR8oCWRBdNY7dGrS0WPddKSoh','DCkVnwVcI8kGW4xdMG','nmk3mSoWAq','W7dcMwVdMa','muvUWPhdL8oyW4pdLW','W45DeWtcJa','WRdcGxxcH8oO','kdpdVMm','y8oarCkVhJ0','W5uNW5pdSmka','o045WOm','W4SdW63dGmkR','W6/dILe3WPddPJJcPIxdQ8o5WQ0Fyq','W7FcL3VdNa','zMfX','b8kpoCkhaG','uZxdHtW','oKxcJM1G','5zg05zgM5O+a5y+L6l2W5zIp56M2W5WYW5ldUowSKUIWJW','gqpcRSokDq','uSo1WOfmW6JcJ1Tg','W4KKhhuD','W6OfW7/cPJi','W5RdHvS/oXnHW5tdUbm','W5hcPZBcSCoN','WRVcMhJcUwOOW7n9WPxcOCofW7K','iJCCn3O','zCoZASkhlW','6ksH5P2d5OIW5yMF5l+J5PAm5PcV5PAc5z2I5z6A','dYKZbqtdOmk4mgu','W6NcTCoxpSojWQZdQGu','W7S/W7hdU8kl','BmotW4ZcIW','W7jdWPm','owLSWOK','WQrTW4pdUCoU','W6hdS8klvIGkW4TLgCk+zColW57cQSoUWQK8W7ldH8koW4b1W5fAuav/vSoDfGtcI8koWOtdICoDD3FdNauhWO/cN8ojW7BcMCo5','W5tdM8oKW6ZcGa','W67dKXqKoW','pvyNWOlcULu','iSkZWRTJW7y','WQdcVetcUq','imovCNrr','nI3dT8oLWRe','kCkDaCkrlSkCW7G','772t5y6e5AEi5zcP5BUuwa','W6ZdV8kl','uhOV','W5JcGXdcN8ow','W4iFW7JdUmkm','m8oRW5ywvq','W5JdNmo4W64','6yUS5PYi5Awk6ls1','W6FcMvZdIsDBiCka','W6uUW4K','twzuWQyY','W4j2mIlcHa','WQZcVfC','bmoyW5yjCG','zSoCACk0gaDFwd4','qCodmCkHWO8','Br3dNH4Nh8osWRRdJbLxiXK','6ysR5OI76zYC5lM76kE15P6+5AEt6lER','vq3dNKNcTW','WQpcO1dcRmoC','6yww54UZqSkWdt7dJ8olgJ7MJA3OJAhLVzxLUBJVVRO','e8k3kmkPpa','mConW4S1AYVdVmk8WQT+','u8kxkxdcVa','WO/cHK7cGSob','W4e/o0ZcMa','cJ3dRCovW5y','FGvXWO0','bSkWWO1N','omk0W6yAtW','W7OakLFcHW','amkMW6Oswb8','WPtcMmkgW7xcHa','5zoL5zkI6l6D5zI4WRfzW5FcH+wSGUAULEs4IoEOMG','FqD5W5BcVL7dJ8khnG','h8obW60owG','oNvHWOOw','q8oOemkJWOi','WOPNW6JcOvBcI8oqhx8','bLNcPg56','h0/dRCkFrG','e8k3WOb5W7lcILD8CG','hKJdL8kAya','gHyerG','EWJdPxNcGa','W5ddHCo1W6hdQmoIW6eJCG','BCoZW5xcJfm','WQWHwCojWQe','WQDfW7NdH8oCW57dUq','W7DeWOaaEmkahtBdU8oEA8klW6S5wW0ByLxcJSkeASoLjb1TW7ulW7dcTmo/WRBcNHrvWObrlSo7W5JcTCo3WOZdNW/cMa','fxtdH8kl','W605fW','cCoZW78vtW','bCoNzLjb','zaRdTwZdNXiwWOxdJG','WQDbW6FdJ8osW5a','mJy9aLFLJyVLPjhLKPtLUOxcSa','ahuXWRFcSG','FCoPbmkl','W5RcKwhdJZK','W5O6l0ZcGq','nw7cNvjG','W7mSnhCt','W5SJW7dcKrFdISod','arBcQmojy8o+EIBcGmkiWPGbfXVdUMXHWOvgW43dRfr7hCogWO4Zjq/cRCoSymktW6ysWQNdNSkAWRSTFmoVt3/dISoEmCkMy8o6WOddShXIW5n6WRxdSmokWPW+kCoMWQBcKeSkh8ohB8obDSk+W4xdOWbKWP1CfNCnW7hcGSoqju7cSvryW75uWQPOW77cRCopq15SWOtcMmoZW5HUW4HQW5K','W6SKfxC2ymoE','WRnmW6BdHmop','b1bkWRSCm8oeW78pB2JcHW','WQxcP8ksvtWk','Dx7cTCo9','n8kceSo4ySo3','xmkZmcpdUq','W73cGYtcJSoIWRD2cW','b8kSW7xcPa','CIFdU28e','frycvGvs','WRVcR8o3l8ojW7G','W6W5eN0','W7lcGMldKIy','cG3cUmoC','n8kjWODaW74','wmoTcCk+WOBcKru','jNJdSSkdEW','WQqMwmodWQ10WP4','W5yRW7a4ka','amkNW7ldVCoUW77dRX7dSWfkWRy','WOtcNCk8W6tcSG','W5TQWPG9Ba','W4K4W7pcMqNdVmoxkJaV','BSkngJxdHW','iSkue8kb','A8k4oq','WQhcOSoeW63cHhtdNbG1W5y','WQvYW6JdQCo+','W67cR8oMoCopWRFdRqZcRW','fmkY6z6p5lUm','ymo4W4pcRw8','dSksoCkriW','jutcNL17','ns/dVNOcWR0','W58OcN4o','DIddN2BcOG','W4S6WRFcShy','smkgis3dVW','smoQW4OKWQ3dKru7pSopcCki','lZJdGmo6WRu','ectdR0mw','ocG5mLm','WRLCWPSxySouz3ddQmku','W6vcWRaiBW','c8k1W74KzG'],...(function(){return['htuSEtW','kmkqW6u/BG','ghSOWOpcSG','W7tcQCoDcCo9','6k6Z5Akt5yER5AYK6zoQ','CW7dOqyM','WPT+WQ7cNrFdK8ku','Bmo6ha','nSkrWQnlWQVcQw/PN6hKUyxMJypLJ4hORzVMS6RLPiNOTzxVV5m','AHNcHu9zAmkyWQi','wcRcJwvL','kJBdTgK1','WR4Pcs0','eXddPmoDW5D4','W5/cGg7dRZW','yaNdShy','6yEV5OMA6z6i5lMa','6ywC54Mk5O+n5yYP5P+f6i2h5y6V5P6g5PAB5Pke5PA96zgo5O6X772H','W7BcUKpdUWa','ANldVwOOWP9MWRa','ubJdSmkh','W4tcMmoRpCov','W7aQchG','hSoVDMi','hsxdUCoUW6e','WQldHdFdLG','6k2b5RoR6l2t6ykD','W6qUW4Wp','W7TrWOar','5lUy5Psp5O6i55IV6z2o5RIT776g','WPe7FmoKWOG','W67dUsldOrq','W6SoW7RdPmkQ','vSkpeb3dLG','eCkOW6at','W6VdQmkBxW','drRdRSotW498yW','DSk+itFdOxW/W7qTW7TMs8kSp8k6cCk7WPBdMCogW5VcHCoaWRLDiCkJW7/cVs8','W546WR/cSchdRSo6axK','6k6E5RcG5zg25zcSzSo2EZ3MKypML5VMJzlLJOdLPy/OTjdVVOS','mwzTWRhdSa','W4NcHwZdVWe','WRTpW74','jcpdOCoV','a8k9W6KJrq','nCoqW7WcEW','AgbJWP4G','jSkxfSkB','xCovmmkTWQq','fmkTWRf+W7tcKvb1','W6VcNN3dQHK','W5yYW5pdQSklWRK','W43cLbdcJmok','fcddN8oKWR0','5zgN5zgp6zYA5lUs','W7u9WRdcO0O','mqxcPgRcI0awW5NdMc5QW43cJSklWOnSW7LFWRZdPmkIWQldM8oPBw4kW6VdM8oIWOddRW','oxDIWODYvSo8WPpcUq','kcddTmonW5a','6k6E5RcG6lwz5PwpmmoS','mvvUWOVdLCoQW5q','WQ3cLGr0W4FcUq','W5VdOmkhCd0','5P6C6iYk5y6G5yMG5P2C5Ps35PkL5PAe6zgJ5O6B','FSkOkw8','W5zldcpcQIu','W5xdNmoMW7dcV8k4W7CzzvqRWRzeW5tcJ8kLvW','W6ZdLt3dPc17','6k6x5AkP5yw75A+m6zcJ','ESkQefpcOG','WPJcPcbFW4C','nmkbW4JcLvhcHq','6ywP54ID5O+W5y6K5lQi5yUN5BYs5BUJ6l6A5zIl','rfzxWRyweCon','W5O5WRRcQG','l1vP','iG8NkLS','W6O+W6RdL8kN','WOujw3ddVMBdGwlcGCkkACkVkq','C8kIbcZdMW','W5LlgsZcRalcG3O','5Q+45PUm5lMH6lY4W6aXWP13WRG','W5lcTtNcOSk9WPPDoHm','DCoeW5BcLvFdMbC','qM1lWPWn','5QcE5RQn6AQO5RUVW5CYjZldJwZdJmkVh8koWQRdLSklFtlcSCou','W6xcSgxdTsy','BatdNWuMamos','6i+x5yYuWRDyW4RLP4NOTjS+nq','vSoXWQhcTG','WQxcU8kAW6O','bMi8WOJcUq','oJajCde','uCoWW5PH','suvwWR0','gWFcRComDCk3iq','aMNdISkd','WQfxWR7dGCkJrmk1WQpdUW','qfbiWROk','B3iiWPVcPW','ACoXaSkqWPy','WQ/cPYTQW4a','WQRcUKFcQmoah8o2','W5xdNaiZpq','uSoYWQtcRa','xtddLJO2','lmopqu8','g2/cUW','W7q9W5ed','ASo8aSkdWPyy','A8ooW4hcH+AXI+AYI+MEGEs5UUILIEACH+w9Row6VW','jKjzWOddKa','bG/dG8ohW7y','W6tdJd7dUtPS','qKTbWRa','W6CLx8obWQ55WO8dWOq','zCoXWQlcQSkq','paK3kuW','lYtMJkxLJzFKURJLIRtPLj7ORRldLSoyW7LOkWhcQcyV','W5eZW5ldJCkm','W5S4W6ZcNXtdHa','6i6U5y2E5Awb6lEp77+I572f5BgMiCoHmmkqW7GTW5BdUa','5zoy5zgsWQq8zd3cVUIKQ+AEJEwKLoI0VqtdSq','qhOxWRdcLa','W7VcIqFcLSoXWR19pc8kxG','ySkzhSkaoSkwW5rgW5i','W5CNW4/dP8kkWRm','smoYbSk5WPVcGGZdRmkNrSoX','ESooW4hcNW','W6hdQcu7na','WQBcTKZcPCorcq','CghdUN0aW6m','cu53WP0Y','572g56k45B6K5BMI','W5hcHrNcNCoyWR9XitSnx8osFW5xlaCVmt3dPmkOzMP6W6v2WPztW69vW7tcTqXqWR0','mN5WWPCHbCo7','W43cSSo0a8oF','WQ/cPLpcQCogoCoWW5a','DmkGlZ/dKa','kCkgeSo7ECoY','6iAZ5P2M5Aw36yon5yA25l+z5Ogh6kgd566D5PAw77+45Bwd56wH55AIlWhJGRFMSPFMSQBPN5lKUldMUQq','BqiLWPm','W5tcOwRdVJa','iCkccmo9','W5XxgcdcVa','kf9oWOZdHSoKW5/dNa','rmo0k8kVWRO','BuSSWONcHG','kCkPo8kGfW','W5W+W7FcMW','fSokW5yPBG','kmkXrmoBW4XiqZhdLINcSCozmCou','5yYb56I16yoZ55AQ6iEW5PY05Bwh5yUw6lYT77+354Ye5AcZcq','cSoTW5eBCG','W7FcV8oadSoy','5lI55PAX5O+e55MlW7BcP8ollCo9nM0','W4eIW4ZcPJe','WPuEWRipWPO','W4CPW4xdUG','W7O3WOVcLxC','cXyowarEW70','W7uXWQZcLvK','WRK8wmo3WO4','tfDc','W4ldUZ05gG','pH0XaxK','nSkmeSo7ymoZaG','6yA154Ie5O6f5yYJ6l2X5zQY5B6a5BQeCSk5iu8/W6O','WPi8WOGDWQddQZ7cHM4KW4a','W5C+WOChWRRdKsRcLNj2','W7xcO8okeSot','WQCIESofWO4','dxXBWRZdKW','WQ7cTK7cP8orba','gSkWWQzYW6i','W6VdPSkmq20e','W4tcPrxcTSoi','x8oLW6NcRKC','EWD5W5BcVL7dJ8khnG','WOiMWOqDWQddQYlcI30','WOi8WOGjWP3dVq','acSXcKpcSmk/kG','W71fWOWBqa','AXldKwpcJa','W68Un2GJ','DK9VWPmJ','b8k1W6G','FmkLmt4','W7aSfLm6','wfddPmos','WPqrWOqHWP4','bCktW7u1Da','imkzbSkd','5A6d6zgg5Qga5B6t5PET5PEs772N6ls96lYz5yUa6l6UWQVcSoMCOUs5IoobTUAWToAZJ+MDP+s7HEA7TW','kgBcGhTX','W6dcG23dJIfajSkjWQi','WPz0WPhdQa','W4xdTwddGcPTW65ZW5ZcMmozW7/dHCkvWPb1','wCoBWOpcMSkS','q8oPhmk6WPZdILBcOmkYwCoQWOi6dw5qWQnJe8orf8oRs8o5W7JcVa3cG11qxcf0W5lcMCkgW6SluMb+WRyEzeq','FCotW5FcHvNdMXC','CfzvWQyA','ASoeW5xcILFdNbC','WRRcSaTUW5i','CCoXpSkYWPa','5Q6M6zYG5RQW5lU65yEj55QM6z2X5RISCUs5VUA0J+E+J2ldOSkBW5TBW6inECoXxWtdUsOXixLoW4OVkW','W7/cUCoqemod','yd3dSmo3WRJdOCkjvNa','dSkoWQDoW7W','WP88WPe','qrBdPXyq','W6JcNaFcLSo5WR15gcCrwmkErHjnma','tYJcMSoApSkty8kJk3xcGCkt','W6WYc3u','lx5gWPee','WQa8WOelWPi','WRVcHwZcL8ok','bwJcLMXXC11oWRvdzvHqWQddR8kcW7ioWRFcPrrTD101hg8kyt87WPhcHw1qW7OyWPhdJCo1W71ditNdP8oWtZZdOCo/fmojlSoaWRaWWQ/dQGVdSCkewW','W63dOWddPcS','W4xdHSoWW6pPIQ7MNPxPLPRORQuMqZdcTfpdSSkfWQyc','yCoPWPlcL8kq','W5SMW5W1iG','vCoUWRxcO8kV','WQ4bW4Dco8ooCehdLComDa','44gF5Rgk5Rg96zYv5lQf44cP576z5Bo3jK9Cb2hdR8kHWQ/MRPtMM5a+hb8','DCkVnwVcIW','ESkRisy','WRiXs8osWQf4','BWFdP3VcIfq','5lQq5PE15O6f55UoWPVcPmoNfSkHk3e','WRRdNKFcKq','nCknhmk1bW','nf7cM1TLfmonW6hdTYrUF1NcTSoIrCkszmk4lCohW4FcG8k2tCodBI3dG8k9dtfNWPJdSWXfW43cNmktWOddM8k8jqlcK8oIW6pdOrNdLSk5WPymW6XKW7JcJW1nWQq1d8oCW5VdPq','jSoPe8kEWPeqgtZdVYRcJCo2i8oSW7pdVmkQAJldPCosW5SU','AHldOh/cNHXBW4pdL2u+WOJdISkgWOr1W7jvW6NcOCk1WQdcJmo2k2Te','vKGbWQVcMa','axGUWQhcKa','W6qqW4OYjG','WQdcPKBcLmokp8o2W447WRqP','m1FdGKNcOw0/WPq','W4bYhWZcHW','h8keW4iKwa','rYJcLCoDo8ktxSk1cvxcLCky','rSoOg8kJWOZcPqVdOW','W5LlgsZcRa','wSoyB8k2lq','lYedwcy','h8kqpSo1yW','W6qtWR/cMmknWOVdRmktoty5W6i','W7ZdQmorW6K','ktxdVMiu','W74tW7VdMSkf','W57dLaq1jG','BcTGWPqUk8o6WR4','v8ofW7pcSKq','yHZdPXSX','572z56c25B2l5BUE','i8onW5qZDHm','W4ldVY8Pjq','jmkphSoPymotaG','W7K/fN8O','pL95WOe','W5anW4tdPSka','q8o7WONcT8kU','yqNdSgO','W70nW6pdJCks','mXldSSoYW6G','cSk2WQ18W5u','W6W9W6/cMXK','EmofC8k+hG','nLyrWOJcVq','WRJcNWrL','tmoIWO95W6hdGG','DSoMhSkmWPC','W4qHbhdcRW','aCkmnCkika','5RgJ5Ro+6z6M5lIx','mCkHm8o2vq','DXldSIldLq','WOBcJejGzu9m','5lMr5Psf5O+U55QV6z+L6lsgW5JdRG','WOvYW5/dICoq','WQqFWP4hWOa','W74tW7VdMSkfqmkpWRO','pg3dHmk7yW','A8onW4ZcHvm','metcUubd','muvUWPhdL8oeW5/dNCoi','WQzpW6FdJmoqW5tdUa','mvDgWQa6','ACogFSkK','5QYL5PQq5lUx6l+ep8kIowJcJCk6W4vxhfZdPq','WOybWOu7WPy','WQmHtmogWQDI','pY7dS2S','BCohm8kJWQ0','WO7cIW3cJCoqh8oRW59/WPCHstpcVmom','W6PcWPG','jIVcQSobrW','Fmk/nwhcMSkCW4FdGK3dKmkw','u34VWQK','W4aAWQRcTvy','WQKGxSoqWReQW5rvW5GTWPldTYhdRHzpW7NdVqhcPx3dHSoYEXJdM8kGpcuJrNtdKIbkW5BdUSo4WORcR8klW5ZcVSoEW7/dI8oQWOldUSk2W5RcG2VcPINcM3pdNXBcOmk/v8knoCkvW7lcUa','WPNcNG9GW6K','mSowW4iJ','W77cTCoGlW','W5WfW5ddImkU','WPKQWQG2WRW','j8kVWOHSW4S','ouaQWOhcHW','lI3dTSo+','W6VcGXpcGW','hbBcTCovyW','WOqHWOO','W50uWRZcNfK','pXpcUmoWvq','WPFcT0/cSmoD','gq0nubO','wSoaW7dcOfi','isGunxW','eXZdRG','l0hdGG','mmkTpCkOgW','WQ/cTCknW7S','bcqHeLpcPG','W5xcLCoujmoF','bSoythLJ','WRpcGai','WRRcV8kLW7RcKG','E8k4jYtdVsj1','WQekWQqlWRu','rxOXWQ3cJ8kE','ka4mCae','W4DkcZFcUYtcPN/cR8kV','o3pcL01M','W6edW7JdN8khDSkyWOBdQdWC'];}())];}());I1IIlI1i=function(){return iiilI11i;};return I1IIlI1i();};i1I1l1Ii();const {EVENT_NAMES:iIIllIII,request:ilIIIIi,on:IIi1I1i,send:iI11lIlI,currentScriptInfo:lI1ll1l1,env:I11Iii}=globalThis['lx'],IIi1iili=I11Iii===Il1ilIll(0x21e,'69A!');let i11iIIll=![];const ll11ilI1=globalThis['lx'][Il1ilIll(0x284,')eH2')];!1&&(i11iIIll=!![],IIliIIil(Il1ilIll(0x2ce,'[jJp')));const IIliIIil=(...iilI11II)=>{const iiiIili=Il1ilIll,IIIiiI1={'NOgGE':iiiIili(0x294,'Ipqv')};if(DEV_LOG)console[iiiIili(0x41f,'aZ3I')](IIIiiI1[iiiIili(0x32e,'*q&)')],...iilI11II);},Ii1IIii=new Map(),I11llIil=I1ll11iI=>{const lliI11iI=Il1ilIll,ilIIlii={'eBbOJ':lliI11iI(0x23b,'eR$A'),'vYpoX':function(i1liI1l1,illIl1Ii){return i1liI1l1>illIl1Ii;},'WKeJx':function(III1iil,llIilliI){return III1iil===llIilliI;},'JOhTy':lliI11iI(0x37d,'aZ3I'),'CwKeM':lliI11iI(0x344,'6Bz2')},Il1i1i1i=Ii1IIii[lliI11iI(0x1d5,'suJi')](I1ll11iI);if(!Il1i1i1i)return null;if(ilIIlii[lliI11iI(0x435,'cQ&$')](Date[lliI11iI(0x313,'v5Gx')](),Il1i1i1i[lliI11iI(0x285,'rZmq')]))return ilIIlii[lliI11iI(0x223,'eR$A')](ilIIlii[lliI11iI(0x440,'*q&)')],ilIIlii[lliI11iI(0x455,'[sVq')])?iII1iIIi[lliI11iI(0x21b,'Ipqv')]()[lliI11iI(0x444,'R8*)')](hlWHdy[lliI11iI(0x37c,'s6Ck')])[lliI11iI(0x2d3,'fQBi')]()[lliI11iI(0x2ea,'v5Gx')](lIIili11)[lliI11iI(0x27f,'Zjru')](hlWHdy[lliI11iI(0x300,'v5Gx')]):(Ii1IIii[lliI11iI(0x2c4,'96!B')](I1ll11iI),null);return Il1i1i1i[lliI11iI(0x453,'p])#')];},iii111ii=(lIl1lil1,ilIIil11)=>{const II1IiiIl=Il1ilIll,II1l1lIl={'buxkK':function(iII1lIl,il1i1llI){return iII1lIl+il1i1llI;}};Ii1IIii[II1IiiIl(0x28d,'fQBi')](lIl1lil1,{'data':ilIIil11,'expire':II1l1lIl[II1IiiIl(0x2f8,'UbQ2')](Date[II1IiiIl(0x26c,')qtE')](),CACHE_TTL)});},IIIl1i1i=(IIiliII,IiiilII={})=>new Promise((lIi1IIil,iI1ll111)=>{const iiii1Il=Il1ilIll,i1l11={'MgrFJ':function(il1il,lIIllIl){return il1il+lIIllIl;},'iTNqM':iiii1Il(0x1bd,'6Bz2'),'LexMq':function(lilIiiI,li11III){return lilIiiI!==li11III;},'foaFv':iiii1Il(0x441,'7u*g'),'WLaeg':iiii1Il(0x3a7,'rZmq'),'FwUZi':function(I11l1Ili,l1lI1i1){return I11l1Ili(l1lI1i1);},'GmjfM':function(lI1Ii1li,iIilI1II,llIil11i){return lI1Ii1li(iIilI1II,llIil11i);},'iBNuY':iiii1Il(0x342,'*q&)'),'VLtjm':function(l1Ii1I1I,Illii1i){return l1Ii1I1I!==Illii1i;},'tLoPg':iiii1Il(0x374,'7u*g'),'FWEYc':function(l1IIl1l1,IiIiiIil){return l1IIl1l1(IiIiiIil);},'Dqqmc':function(lliIl1ll,lIl1I1i1,iii11llI,lIlIl111){return lliIl1ll(lIl1I1i1,iii11llI,lIlIl111);}},iIi1l1Il=IiiilII[iiii1Il(0x3cb,'6Bz2')]||0x1f40,IllIl1lI=i1l11[iiii1Il(0x371,'Zjru')](setTimeout,()=>{const Illl1IlI=iiii1Il;if(i1l11[Illl1IlI(0x23d,'cQ&$')](i1l11[Illl1IlI(0x457,'U34Z')],i1l11[Illl1IlI(0x244,'*q&)')]))i1l11[Illl1IlI(0x41c,'26iV')](iI1ll111,new Error(Illl1IlI(0x27d,'aZ3I')+iIi1l1Il+Illl1IlI(0x24c,'^Qts')+IIiliII));else return i1l11[Illl1IlI(0x2e3,'s6Ck')](i1l11[Illl1IlI(0x34c,'R8*)')](i1l11[Illl1IlI(0x1fb,'k^MK')],lII1l11[Illl1IlI(0x1cd,'*q&)')]()[Illl1IlI(0x1c4,'ZARE')](0x24)[Illl1IlI(0x305,'p])#')](0x2,0x8)),I11iillI[Illl1IlI(0x411,'ZARE')]()[Illl1IlI(0x273,'eR$A')](0x24)[Illl1IlI(0x35f,'nKKY')](-0x4));},iIi1l1Il);i1l11[iiii1Il(0x34e,'Cl7l')](ilIIIIi,IIiliII,IiiilII,(iiIIIliI,iIiIl1i1)=>{const lI1II1l=iiii1Il,ll1i1ilI={'GWeCe':function(i1iI1ili,ill1IlIl,I1lIIIl1){const ll11I11=ilii1Ili;return i1l11[ll11I11(0x376,'eR$A')](i1iI1ili,ill1IlIl,I1lIIIl1);},'brpnZ':i1l11[lI1II1l(0x3b2,'p6Sf')]};if(i1l11[lI1II1l(0x23a,'T4n)')](i1l11[lI1II1l(0x32f,'wV8U')],i1l11[lI1II1l(0x304,'U34Z')]))return ll1i1ilI[lI1II1l(0x2d0,'p])#')](ll11iill,ll1i1ilI[lI1II1l(0x1cb,')eH2')],i11lllli),Iill1lI1;else{i1l11[lI1II1l(0x227,'wV8U')](clearTimeout,IllIl1lI);if(iiIIIliI)return i1l11[lI1II1l(0x288,'Zjru')](iI1ll111,iiIIIliI);i1l11[lI1II1l(0x247,'^Qts')](lIi1IIil,iIiIl1i1);}});}),i11iIiil=IIiii1Ii=>typeof IIiii1Ii===Il1ilIll(0x2af,'^zlC')&&IIiii1Ii[Il1ilIll(0x2a2,'k^MK')]()!=='',i1il1ili={'tx':[Il1ilIll(0x2ff,'aZ3I'),Il1ilIll(0x218,'nfUT'),Il1ilIll(0x3a3,'26iV'),Il1ilIll(0x268,'s6Ck'),Il1ilIll(0x33e,'6Bz2'),Il1ilIll(0x221,'p])#'),Il1ilIll(0x1e9,'s*U5'),Il1ilIll(0x399,'Zjru')],'wy':[Il1ilIll(0x1ee,'*q&)'),Il1ilIll(0x306,'7u*g'),Il1ilIll(0x456,'^Qts'),Il1ilIll(0x27b,'BwAn'),Il1ilIll(0x3df,'wV8U'),Il1ilIll(0x37f,'69A!'),Il1ilIll(0x2b3,'rZmq')],'kw':[Il1ilIll(0x25b,'p])#'),Il1ilIll(0x21c,'xQ%A'),Il1ilIll(0x3f3,'s*U5'),Il1ilIll(0x209,'zsx^'),Il1ilIll(0x2ab,'^Qts'),Il1ilIll(0x346,'EMUQ'),Il1ilIll(0x22b,'Cl7l'),Il1ilIll(0x386,'SBbl')],'kg':[Il1ilIll(0x2cf,'fQBi'),Il1ilIll(0x3f2,'3UQY'),Il1ilIll(0x351,'Zjru'),Il1ilIll(0x200,')eH2'),Il1ilIll(0x3f0,'z]*!'),Il1ilIll(0x2a4,'c@XH'),Il1ilIll(0x326,'zsx^')],'mg':[Il1ilIll(0x33b,'8HlT'),Il1ilIll(0x328,'Ipqv'),Il1ilIll(0x22d,'[sVq'),Il1ilIll(0x1c3,'SBbl'),Il1ilIll(0x2d2,'p6Sf')],'qs':[Il1ilIll(0x3c7,'R8*)'),Il1ilIll(0x3b6,'R8*)'),Il1ilIll(0x3fc,'c@XH'),Il1ilIll(0x2aa,'xQ%A'),Il1ilIll(0x43c,'eR$A'),Il1ilIll(0x2a4,'c@XH')]},liIIIiIl=async(III1lI1l,iliiliI1)=>{const Ilii1I11=Il1ilIll,III1l1I1={'WUSka':function(iiIlil1i,ll11Iii1){return iiIlil1i(ll11Iii1);},'QogeF':function(i1II1I,IiIII1){return i1II1I(IiIII1);},'WkJFZ':function(ll1I11i1,l1Ii1l1){return ll1I11i1===l1Ii1l1;},'IDFKY':Ilii1I11(0x275,'7u*g'),'peANa':Ilii1I11(0x2bb,'^zlC'),'MPERc':Ilii1I11(0x246,'[sVq'),'VUtyr':Ilii1I11(0x29f,'eR$A'),'Uydag':Ilii1I11(0x3f2,'3UQY'),'BaUFd':Ilii1I11(0x3da,'7u*g'),'uxKTT':function(l1liI1il,iiIll1il){return l1liI1il===iiIll1il;},'Qrpsc':Ilii1I11(0x1cc,'6Bz2'),'gCCRj':Ilii1I11(0x308,'xQ%A'),'wTqCC':function(Il1IIiiI,llII1I11,Ill11ll1){return Il1IIiiI(llII1I11,Ill11ll1);},'eLLFU':function(I1iI1iII,ilill1il){return I1iI1iII===ilill1il;},'HmFSJ':function(IIIIlIl1,iliiIiil,l1lI1III){return IIIIlIl1(iliiIiil,l1lI1III);},'ZWaIY':Ilii1I11(0x3c1,'c@XH'),'WXcgO':function(lII1IIiI,Ilii1Iil){return lII1IIiI!==Ilii1Iil;},'PwlOh':Ilii1I11(0x1fd,'k^MK'),'uRpje':Ilii1I11(0x3d6,'s6Ck'),'EXKMM':function(i1IlIil1,Ii1Ilii,li1liIi){return i1IlIil1(Ii1Ilii,li1liIi);},'kAyEn':Ilii1I11(0x3c9,'69A!'),'WECDt':function(iIIiII,iI1Ii1){return iIIiII(iI1Ii1);},'GDLHq':Ilii1I11(0x3be,'nfUT'),'Fspsv':Ilii1I11(0x3b5,'^Qts'),'YYULl':Ilii1I11(0x40f,'eR$A')},iiliiIll=III1lI1l?.[Ilii1I11(0x266,'R8*)')];if(!iiliiIll)throw new Error(III1l1I1[Ilii1I11(0x3a9,'26iV')]);if(!YuNingXi||III1l1I1[Ilii1I11(0x2fb,'c@XH')](YuNingXi[Ilii1I11(0x3d8,'^Qts')](),''))throw new Error(III1l1I1[Ilii1I11(0x3db,'U34Z')]);const l11Il1li={'128k':III1l1I1[Ilii1I11(0x27c,'R8*)')],'320k':III1l1I1[Ilii1I11(0x42d,'Zjru')],'flac':III1l1I1[Ilii1I11(0x431,'cQ&$')],'flac24bit':III1l1I1[Ilii1I11(0x380,'nKKY')],'hires':III1l1I1[Ilii1I11(0x396,'6Bz2')],'atmos':III1l1I1[Ilii1I11(0x2e1,'s6Ck')],'atmos_plus':III1l1I1[Ilii1I11(0x3e2,'xQ%A')],'master':III1l1I1[Ilii1I11(0x3e1,'ZARE')]},IiIIllli=l11Il1li[iliiliI1]||III1l1I1[Ilii1I11(0x2c6,'BwAn')],iI1ll1I=Ilii1I11(0x32a,'U34Z')+III1l1I1[Ilii1I11(0x412,'cQ&$')](encodeURIComponent,iiliiIll)+Ilii1I11(0x311,'nfUT')+III1l1I1[Ilii1I11(0x432,'U34Z')](encodeURIComponent,IiIIllli);let iii1IlII=null;try{if(III1l1I1[Ilii1I11(0x3e6,'T4n)')](III1l1I1[Ilii1I11(0x30b,'c@XH')],III1l1I1[Ilii1I11(0x408,'cQ&$')]))throw new lllI1I1(Ilii1I11(0x2b8,'R8*)')+iIIiii1i[Ilii1I11(0x28b,'c@XH')]+Ilii1I11(0x217,'U8E6')+(iiIIIiiI[Ilii1I11(0x1c7,'UbQ2')]||''));else{const iIiiilI1=await III1l1I1[Ilii1I11(0x301,'fnKL')](IIIl1i1i,iI1ll1I,{'timeout':0x2710,'headers':{'X-API-Key':YuNingXi[Ilii1I11(0x25d,'wV8U')]()}}),Ii1lI11=III1l1I1[Ilii1I11(0x254,'p])#')](typeof iIiiilI1[Ilii1I11(0x379,'Ipqv')],III1l1I1[Ilii1I11(0x270,'c@XH')])?JSON[Ilii1I11(0x459,'aZ3I')](iIiiilI1[Ilii1I11(0x364,'I$TL')]):iIiiilI1[Ilii1I11(0x3f8,'aZ3I')];III1l1I1[Ilii1I11(0x381,'SBbl')](IIliIIil,III1l1I1[Ilii1I11(0x243,'fnKL')],Ii1lI11);if(III1l1I1[Ilii1I11(0x242,'69A!')](Ii1lI11[Ilii1I11(0x222,'aZ3I')],0x0)&&Ii1lI11[Ilii1I11(0x38b,'T4n)')]){if(III1l1I1[Ilii1I11(0x3a0,'U34Z')](III1l1I1[Ilii1I11(0x38e,'69A!')],III1l1I1[Ilii1I11(0x425,'3UQY')])){if(illlIiI){const I1illlii=l1iIlliI[Ilii1I11(0x320,'xQ%A')](il1IIIi1,arguments);return liII=null,I1illlii;}}else throw new Error(Ilii1I11(0x3a6,'p])#')+Ii1lI11[Ilii1I11(0x30a,'nKKY')]+Ilii1I11(0x2c5,'cQ&$')+(Ii1lI11[Ilii1I11(0x2e5,'c@XH')]||''));}let llI1lIii=null;if(Ii1lI11?.[Ilii1I11(0x3d7,'I$TL')]&&III1l1I1[Ilii1I11(0x2b6,'xQ%A')](i11iIiil,Ii1lI11[Ilii1I11(0x3dc,'96!B')]))llI1lIii=Ii1lI11[Ilii1I11(0x22e,'T4n)')];else{if(Ii1lI11?.[Ilii1I11(0x324,'T4n)')]?.[Ilii1I11(0x3f6,'[jJp')]&&III1l1I1[Ilii1I11(0x1d6,'Ipqv')](i11iIiil,Ii1lI11[Ilii1I11(0x324,'T4n)')][Ilii1I11(0x36b,'UbQ2')]))llI1lIii=Ii1lI11[Ilii1I11(0x302,'[sVq')][Ilii1I11(0x37b,'v5Gx')];else Array[Ilii1I11(0x43b,'[jJp')](Ii1lI11?.[Ilii1I11(0x25e,'UbQ2')])&&Ii1lI11[Ilii1I11(0x2ae,'wV8U')][0x0]?.[Ilii1I11(0x22e,'T4n)')]&&III1l1I1[Ilii1I11(0x1bb,'EMUQ')](i11iIiil,Ii1lI11[Ilii1I11(0x20d,'^zlC')][0x0][Ilii1I11(0x1dc,'wV8U')])&&(llI1lIii=Ii1lI11[Ilii1I11(0x36e,'suJi')][0x0][Ilii1I11(0x3dc,'96!B')]);}llI1lIii&&(iii1IlII=llI1lIii[Ilii1I11(0x44d,'cQ&$')]());}}catch(ilili1II){if(III1l1I1[Ilii1I11(0x2e7,'SBbl')](III1l1I1[Ilii1I11(0x201,'nKKY')],III1l1I1[Ilii1I11(0x3fe,'7u*g')])){III1l1I1[Ilii1I11(0x2c3,'6Bz2')](lli11Iii,lllIlill);if(lI11lI11)return III1l1I1[Ilii1I11(0x39c,'3UQY')](lliI1l11,iiliIiII);III1l1I1[Ilii1I11(0x319,'v5Gx')](ilIl11Il,Ili1iilI);}else{III1l1I1[Ilii1I11(0x42c,'[jJp')](IIliIIil,III1l1I1[Ilii1I11(0x3d9,'Ipqv')],ilili1II[Ilii1I11(0x27e,'fQBi')]);throw ilili1II;}}if(iii1IlII&&III1l1I1[Ilii1I11(0x341,'^Qts')](i11iIiil,iii1IlII)){if(III1l1I1[Ilii1I11(0x338,'69A!')](III1l1I1[Ilii1I11(0x2f3,'nKKY')],III1l1I1[Ilii1I11(0x2d8,'s*U5')]))return iii1IlII;else iiIlIl1l=III1l1I1[Ilii1I11(0x1e5,'zsx^')](typeof I1Ii1il1[Ilii1I11(0x1cf,'96!B')],III1l1I1[Ilii1I11(0x270,'c@XH')])?l1I1lIiI[Ilii1I11(0x1d1,'nfUT')](ilI1Iiil[Ilii1I11(0x2c2,'nKKY')]):iii1llll[Ilii1I11(0x3ef,'p6Sf')];}throw new Error(III1l1I1[Ilii1I11(0x443,'R8*)')]);},i111I1I1=async(ilIlII11,li1lI1l)=>{const iIiil1i=Il1ilIll,IIllil={'DxgvZ':iIiil1i(0x322,'*q&)'),'KMorT':function(i1i1ill,liIllIii){return i1i1ill===liIllIii;},'inRPK':iIiil1i(0x286,'eR$A'),'ZTwAj':iIiil1i(0x24f,'R8*)'),'tCKWx':iIiil1i(0x3de,'*q&)'),'hYyHm':iIiil1i(0x2a8,'96!B'),'eiZXc':iIiil1i(0x3cf,'EMUQ'),'PcQmp':iIiil1i(0x44e,'I$TL'),'bcTZx':iIiil1i(0x224,'0*r@'),'lnVkU':iIiil1i(0x309,'0*r@'),'enbnV':function(lI11I11i,II11lil1){return lI11I11i(II11lil1);},'BIaPH':function(llI1Ilii,liii11I1){return llI1Ilii(liii11I1);},'gYxfp':function(l1IilIIl,illl1ilI,iii11ii1){return l1IilIIl(illl1ilI,iii11ii1);},'OBxQg':iIiil1i(0x454,'c@XH'),'aWZct':iIiil1i(0x307,'rZmq'),'mkGUZ':function(l1iIIiIi,iIIII1II){return l1iIIiIi===iIIII1II;},'gTolK':iIiil1i(0x343,'s*U5'),'dNMit':function(l11lIIi,iii11i1I,ii11Ii1I){return l11lIIi(iii11i1I,ii11Ii1I);},'nsvmA':iIiil1i(0x20b,'SBbl'),'EtGjg':function(l1iii1iI,liIlIiil){return l1iii1iI===liIlIiil;},'PoVDJ':function(I1iIiii1,Il1IIl){return I1iIiii1(Il1IIl);},'pRaBC':iIiil1i(0x426,'^Qts'),'Byedk':function(lllIlI1,iiII1ill,lliillI){return lllIlI1(iiII1ill,lliillI);},'nZpZT':iIiil1i(0x2b0,'nKKY')},li1I1I1I=ilIlII11?.[iIiil1i(0x214,'EMUQ')];if(!li1I1I1I)throw new Error(IIllil[iIiil1i(0x276,'Ipqv')]);if(!YuNingXi||IIllil[iIiil1i(0x1ea,'26iV')](YuNingXi[iIiil1i(0x44d,'cQ&$')](),''))throw new Error(IIllil[iIiil1i(0x2de,'Cl7l')]);const ilIil1i={'128k':IIllil[iIiil1i(0x2d5,'suJi')],'192k':IIllil[iIiil1i(0x430,'suJi')],'320k':IIllil[iIiil1i(0x1c5,'3UQY')],'flac':IIllil[iIiil1i(0x26f,'s*U5')],'hires':IIllil[iIiil1i(0x225,'k^MK')],'atmos':IIllil[iIiil1i(0x310,'ZARE')]},IiliII1I=ilIil1i[li1lI1l]||IIllil[iIiil1i(0x2db,'s*U5')],ilii1lil=IIllil[iIiil1i(0x360,'U34Z')],IliliIii=ilii1lil+iIiil1i(0x32b,'^zlC')+IIllil[iIiil1i(0x1f7,'BwAn')](encodeURIComponent,li1I1I1I)+iIiil1i(0x2b5,'OXq9')+IIllil[iIiil1i(0x1bc,'Cl7l')](encodeURIComponent,IiliII1I);try{const i1I1I11i=await IIllil[iIiil1i(0x390,'U34Z')](IIIl1i1i,IliliIii,{'method':IIllil[iIiil1i(0x20c,'*q&)')],'timeout':0x3a98,'headers':{'X-API-Key':YuNingXi[iIiil1i(0x220,'EMUQ')](),'User-Agent':IIllil[iIiil1i(0x32d,'suJi')]}}),Ii11IIl1=IIllil[iIiil1i(0x354,'[jJp')](typeof i1I1I11i[iIiil1i(0x271,'[sVq')],IIllil[iIiil1i(0x261,'rZmq')])?JSON[iIiil1i(0x44f,'7u*g')](i1I1I11i[iIiil1i(0x265,'U8E6')]):i1I1I11i[iIiil1i(0x2fd,'T4n)')];IIllil[iIiil1i(0x31c,'rZmq')](IIliIIil,IIllil[iIiil1i(0x419,'Zjru')],Ii11IIl1);if(IIllil[iIiil1i(0x355,'[sVq')](Ii11IIl1[iIiil1i(0x264,'fnKL')],0x0)&&Ii11IIl1[iIiil1i(0x3fa,'BwAn')])throw new Error(iIiil1i(0x31d,')eH2')+Ii11IIl1[iIiil1i(0x226,'OXq9')]+iIiil1i(0x289,'nKKY')+(Ii11IIl1[iIiil1i(0x392,'aZ3I')]||''));if(!IIllil[iIiil1i(0x260,'OXq9')](i11iIiil,Ii11IIl1?.[iIiil1i(0x2fc,'fnKL')]))throw new Error(IIllil[iIiil1i(0x230,')qtE')]);return Ii11IIl1[iIiil1i(0x206,'EMUQ')][iIiil1i(0x1c6,'nKKY')]();}catch(I1IIl){IIllil[iIiil1i(0x21a,'T4n)')](IIliIIil,IIllil[iIiil1i(0x1c1,'I$TL')],I1IIl[iIiil1i(0x410,'0*r@')]);throw I1IIl;}},ill1lll=async(li1ll111,lIIiilil)=>{const l1i1lii=Il1ilIll,IIillIII={'CkLUf':l1i1lii(0x3c2,')qtE'),'tusNi':function(IillIiii,lIII1Ili,iIlIl1l){return IillIiii(lIII1Ili,iIlIl1l);},'jtOvS':l1i1lii(0x259,'z]*!'),'vFjHs':l1i1lii(0x315,'Ipqv'),'hgmCa':l1i1lii(0x3f4,'Cx(6'),'ynqvm':function(IiI1ili,Il11iI){return IiI1ili(Il11iI);},'Jsblx':function(i1Ii111I,iiIlili){return i1Ii111I(iiIlili);},'fKQdS':l1i1lii(0x434,'nKKY'),'nuWBb':l1i1lii(0x1c2,'96!B'),'KTrzv':l1i1lii(0x1da,'EMUQ'),'PhpId':l1i1lii(0x25c,')eH2'),'huxim':l1i1lii(0x3cc,'6Bz2')},illII11=li1ll111?.[l1i1lii(0x266,'R8*)')];if(!illII11)throw new Error(IIillIII[l1i1lii(0x348,'3UQY')]);const iIIIIii=await IIillIII[l1i1lii(0x2b9,'7u*g')](IIIl1i1i,l1i1lii(0x267,'T4n)'),{'method':IIillIII[l1i1lii(0x34d,'eR$A')],'headers':{'Content-Type':IIillIII[l1i1lii(0x298,'p])#')],'User-Agent':IIillIII[l1i1lii(0x2fe,'EMUQ')],'X-Api-Key':''},'body':{'source':'wy','musicId':illII11,'quality':lIIiilil},'follow_max':0x5,'timeout':0x2710}),{body:I111IIli}=iIIIIii;if(!I111IIli||IIillIII[l1i1lii(0x1ff,'zsx^')](isNaN,IIillIII[l1i1lii(0x1f0,'fnKL')](Number,I111IIli[l1i1lii(0x205,'k^MK')])))throw new Error(IIillIII[l1i1lii(0x3c4,'ZARE')]);switch(I111IIli[l1i1lii(0x373,'ZARE')]){case 0xc8:if(!I111IIli[l1i1lii(0x1dc,'wV8U')]||!IIillIII[l1i1lii(0x235,'U34Z')](i11iIiil,I111IIli[l1i1lii(0x1dc,'wV8U')]))throw new Error(IIillIII[l1i1lii(0x1d0,'z]*!')]);return I111IIli[l1i1lii(0x3eb,'nfUT')][l1i1lii(0x3d1,'fnKL')]();case 0x193:throw new Error(IIillIII[l1i1lii(0x413,'v5Gx')]);case 0x1ad:throw new Error(IIillIII[l1i1lii(0x2ca,'ZARE')]);case 0x1f4:throw new Error(l1i1lii(0x29a,'eR$A')+(I111IIli[l1i1lii(0x422,'Cx(6')]??IIillIII[l1i1lii(0x1f8,'0*r@')]));default:throw new Error(I111IIli[l1i1lii(0x395,'p6Sf')]??IIillIII[l1i1lii(0x1ec,'[jJp')]);}},IlI11I1l=async(i1IIiIli,l1liI)=>{const lilliIIl=Il1ilIll,IilIilI={'sAWHQ':function(lilI1iil,iI1iilI){return lilI1iil===iI1iilI;},'HEEZD':lilliIIl(0x36f,'s6Ck'),'cRpLM':lilliIIl(0x2b7,'SBbl'),'pbnVW':function(IiII1liI,iilII1iI){return IiII1liI<=iilII1iI;},'JvgUh':function(lili11Il,i1IIIlI1){return lili11Il-i1IIIlI1;},'tLuIH':function(i111lll1,I11111l1){return i111lll1*I11111l1;},'xzCsT':lilliIIl(0x42b,'fQBi'),'jeDDc':lilliIIl(0x39f,'nfUT'),'HlUMx':lilliIIl(0x248,'Cl7l'),'tHmat':lilliIIl(0x1f5,'*q&)'),'zrDxd':lilliIIl(0x2f4,'*q&)'),'IUunl':function(il1lIllI,l1llIlIl){return il1lIllI(l1llIlIl);},'ZsBin':function(IIi1I1iI,liillliI){return IIi1I1iI(liillliI);},'bpVQJ':function(ililIll,Iii11II1){return ililIll!==Iii11II1;},'TapSj':lilliIIl(0x1e4,'U34Z'),'IGUfX':lilliIIl(0x281,'6Bz2')},IIIlI11i=i1IIiIli?.[lilliIIl(0x2e2,'69A!')];if(!IIIlI11i)throw new Error(IilIilI[lilliIIl(0x2b2,'R8*)')]);const iIi1IlI1={'128k':IilIilI[lilliIIl(0x2dc,'ZARE')],'320k':IilIilI[lilliIIl(0x3c3,'7u*g')],'flac':IilIilI[lilliIIl(0x1ed,'R8*)')],'flac24bit':IilIilI[lilliIIl(0x2f0,'eR$A')],'hires':IilIilI[lilliIIl(0x2b1,'fQBi')],'atmos':IilIilI[lilliIIl(0x436,'U8E6')],'atmos_plus':IilIilI[lilliIIl(0x3b0,'nKKY')],'master':IilIilI[lilliIIl(0x240,'UbQ2')]},iiiii11I=iIi1IlI1[l1liI];if(!iiiii11I)throw new Error(lilliIIl(0x35a,'U34Z')+l1liI);const I1lIIll=(ll111Ii1=0x4)=>{const il11111l=lilliIIl;if(IilIilI[il11111l(0x398,'UbQ2')](IilIilI[il11111l(0x263,'T4n)')],IilIilI[il11111l(0x1d8,'s*U5')]))throw new lI1Ii1ll(il11111l(0x3bd,'*q&)')+IIi111l[il11111l(0x38b,'T4n)')]+il11111l(0x352,'eR$A')+(IIl1IlI1[il11111l(0x389,'Zjru')]||''));else{if(IilIilI[il11111l(0x3aa,'s*U5')](ll111Ii1,0x0))return 0x0;const li1llI=Math[il11111l(0x382,'R8*)')](IilIilI[il11111l(0x35e,'k^MK')](Math[il11111l(0x3dd,'R8*)')](0x100,ll111Ii1),0x1),Number[il11111l(0x3c5,'I$TL')]);return Math[il11111l(0x215,')qtE')](IilIilI[il11111l(0x332,'p6Sf')](Math[il11111l(0x20a,')qtE')](),li1llI));}},liillI11=IilIilI[lilliIIl(0x29d,'*q&)')](I1lIIll,0x4),i1IliI1=IilIilI[lilliIIl(0x339,'Cx(6')](I1lIIll,0x4),ll1iI1ll=lilliIIl(0x213,'aZ3I')+IIIlI11i+lilliIIl(0x24e,'EMUQ')+iiiii11I+lilliIIl(0x21f,'ZARE')+liillI11+lilliIIl(0x23f,'UbQ2')+i1IliI1,ilIlll1=await IilIilI[lilliIIl(0x3bf,'rZmq')](IIIl1i1i,ll1iI1ll);if(IilIilI[lilliIIl(0x287,'26iV')](ilIlll1?.[lilliIIl(0x265,'U8E6')]?.[lilliIIl(0x34a,'zsx^')],0xc8))throw new Error(ilIlll1?.[lilliIIl(0x26d,'nfUT')]?.[lilliIIl(0x3e4,'T4n)')]||IilIilI[lilliIIl(0x1e0,'s*U5')]);const I1iIIIl=ilIlll1?.[lilliIIl(0x41b,'p])#')]?.[lilliIIl(0x3c0,'[jJp')]?.[lilliIIl(0x22e,'T4n)')];if(!I1iIIIl)throw new Error(IilIilI[lilliIIl(0x229,'8HlT')]);const lilIiiiI=I1iIIIl[lilliIIl(0x2f7,'SBbl')]('?')?I1iIIIl[lilliIIl(0x20f,'[jJp')]('?')[0x0]:I1iIIIl;return lilIiiiI;};function iIlll11(i1iIllIi){const liiill1=Il1ilIll,lIii11Il={'XKAKw':liiill1(0x358,'zsx^'),'DZlMg':liiill1(0x2f1,'U8E6'),'rqqMP':function(l1iiII1I,i1iii1li){return l1iiII1I!==i1iii1li;},'tBOjX':liiill1(0x3ab,'^zlC'),'OdVTr':function(l111lI1I,II1li1Il){return l111lI1I(II1li1Il);},'yVLWo':function(lIllIi1i,l11I1iil){return lIllIi1i(l11I1iil);},'reEuD':function(I1ililI,lI1lIll1,ilIIiili){return I1ililI(lI1lIll1,ilIIiili);},'GcqnU':liiill1(0x2c7,'s*U5')};try{if(globalThis['lx']?.[liiill1(0x33c,'cQ&$')]?.[liiill1(0x283,'p6Sf')]?.[liiill1(0x282,'26iV')]){const lI11ii1l=globalThis['lx'][liiill1(0x3b4,'ZARE')][liiill1(0x367,'OXq9')][liiill1(0x1ef,'eR$A')](i1iIllIi,lIii11Il[liiill1(0x1e2,'^zlC')]);return globalThis['lx'][liiill1(0x37a,'aZ3I')][liiill1(0x3b3,'zsx^')][liiill1(0x330,'96!B')](lI11ii1l,lIii11Il[liiill1(0x397,'EMUQ')]);}if(lIii11Il[liiill1(0x429,'fnKL')](typeof Buffer,lIii11Il[liiill1(0x357,'Cx(6')]))return Buffer[liiill1(0x1c8,'BwAn')](i1iIllIi,lIii11Il[liiill1(0x1be,'Ipqv')])[liiill1(0x41d,'xQ%A')](lIii11Il[liiill1(0x22a,'UbQ2')]);return lIii11Il[liiill1(0x340,'nKKY')](btoa,lIii11Il[liiill1(0x3d0,'R8*)')](unescape,lIii11Il[liiill1(0x31a,'96!B')](encodeURIComponent,i1iIllIi)));}catch(liIi11l){return lIii11Il[liiill1(0x318,'BwAn')](IIliIIil,lIii11Il[liiill1(0x237,'EMUQ')],liIi11l),i1iIllIi;}}function I1lIiIii(){const lI1III11=Il1ilIll,Il1Ii1i1={'qTNld':function(II1I1Iil,i1IlIi1I){return II1I1Iil+i1IlIi1I;},'tUOJT':lI1III11(0x22f,'8HlT')};return Il1Ii1i1[lI1III11(0x448,'Cx(6')](Il1Ii1i1[lI1III11(0x2a7,'Zjru')](Il1Ii1i1[lI1III11(0x384,'[sVq')],Math[lI1III11(0x1f2,'fnKL')]()[lI1III11(0x39a,'cQ&$')](0x24)[lI1III11(0x1fc,'eR$A')](0x2,0x8)),Date[lI1III11(0x3f9,'c@XH')]()[lI1III11(0x1db,'p])#')](0x24)[lI1III11(0x239,'s6Ck')](-0x4));}function l1i1l1l1(){const l111i11l=Il1ilIll,llIi1il1={'SJirr':function(iil1Ii1I){return iil1Ii1I();},'mCFRo':l111i11l(0x299,'U34Z'),'JjKsl':function(I11llilI,ill11){return I11llilI/ ill11;},'MknpY':function(iIIi1i1I,iliI1Ii1){return iIIi1i1I(iliI1Ii1);}},i1ll1Iil=llIi1il1[l111i11l(0x1f1,'[jJp')](I1lIiIii),ilIilIIi={'device_id':i1ll1Iil,'ip':llIi1il1[l111i11l(0x333,'fnKL')],'timestamp':Math[l111i11l(0x3a8,'SBbl')](llIi1il1[l111i11l(0x234,'[sVq')](Date[l111i11l(0x1df,'96!B')](),0x3e8)),'random':Math[l111i11l(0x2c0,'7u*g')]()[l111i11l(0x393,'BwAn')](0x24)[l111i11l(0x231,'ZARE')](0x2,0xc)};return llIi1il1[l111i11l(0x279,'s6Ck')](iIlll11,JSON[l111i11l(0x3ec,'Cl7l')](ilIilIIi));}const I1lii1l1=async(l1illl1i,i11iI1lI)=>{const iIIIiill=Il1ilIll,IlI111i={'xhrWL':function(IliI1,II1i1lii){return IliI1!==II1i1lii;},'ZscBT':iIIIiill(0x43a,'k^MK'),'GwEFV':iIIIiill(0x2dd,'xQ%A'),'sqIPK':function(Ili1iiI,l1l1iiI1,lIl111Ii,Il11l1l1){return Ili1iiI(l1l1iiI1,lIl111Ii,Il11l1l1);},'OxKTB':function(li1iI1I,l1lIIlIi,l11i1llI){return li1iI1I(l1lIIlIi,l11i1llI);},'MIbLX':iIIIiill(0x24a,'eR$A'),'QqukV':iIIIiill(0x1c0,'SBbl'),'PYBea':iIIIiill(0x3d2,'Zjru'),'BIiOX':function(i1ii1lli){return i1ii1lli();},'weLxx':function(Ilil1lli,l1II1iii){return Ilil1lli+l1II1iii;},'itEla':function(Il111i,ii1IliI1){return Il111i+ii1IliI1;},'dCnhv':function(IiIi1ll1,l1iii1i1){return IiIi1ll1+l1iii1i1;},'lBqsK':iIIIiill(0x1ca,'U8E6'),'sfTXm':iIIIiill(0x2eb,'v5Gx'),'rRUGM':iIIIiill(0x3b7,'[sVq'),'qzmUr':iIIIiill(0x2bf,'[sVq'),'mhQkI':function(iIIl1iii,i1lI1i1I){return iIIl1iii+i1lI1i1I;},'KJuLm':iIIIiill(0x3a5,'p6Sf'),'UyhNZ':iIIIiill(0x2c8,'Ipqv'),'FVozR':iIIIiill(0x36a,'96!B'),'JXilH':function(l1IiIll,IIili1i1){return l1IiIll===IIili1i1;},'WOZKs':function(lli1li1,lI1li1l){return lli1li1(lI1li1l);},'aKSeo':iIIIiill(0x3bb,'8HlT'),'DNIIY':iIIIiill(0x394,'ZARE'),'PVYQN':function(ili1iiil,i1IiIII,lii11ii){return ili1iiil(i1IiIII,lii11ii);},'PRVbm':iIIIiill(0x28a,'T4n)'),'Udopx':iIIIiill(0x1d9,')eH2'),'QypKj':iIIIiill(0x1c9,')qtE'),'QLFDg':function(I1i11Ii1,i1i11iii,l1lIliII){return I1i11Ii1(i1i11iii,l1lIliII);},'fvPeL':iIIIiill(0x1e7,'c@XH'),'mVpID':function(Ii11II1,lIIli1Il,Ill1l1ii){return Ii11II1(lIIli1Il,Ill1l1ii);},'RlZri':iIIIiill(0x3ae,'k^MK'),'RgxVf':iIIIiill(0x253,'0*r@')};try{const Iilli11i=l1illl1i?.[iIIIiill(0x258,'EMUQ')]?.[iIIIiill(0x39e,'s6Ck')]?.()||'';if(!Iilli11i){if(IlI111i[iIIIiill(0x274,'p])#')](IlI111i[iIIIiill(0x337,'I$TL')],IlI111i[iIIIiill(0x3ce,'s6Ck')])){if(IlI111i[iIIIiill(0x2e4,'OXq9')](Iii11IiI,IlI111i[iIIIiill(0x26b,'p])#')]))return lllIliIl[iIIIiill(0x38d,'suJi')](IlI111i[iIIIiill(0x3e7,'p])#')]);return IlI111i[iIIIiill(0x420,'v5Gx')](i1i1iliI,i11iilI,l1Ii1l1I[iIIIiill(0x361,'fQBi')],lli1l11i[iIIIiill(0x450,'*q&)')]);}else throw new Error(IlI111i[iIIIiill(0x38c,'v5Gx')]);}const IiII1lIl=l1illl1i[iIIIiill(0x362,')qtE')]||l1illl1i['id']||'',li1i1llI=l1illl1i[iIIIiill(0x345,'Cx(6')]||'',iIiiI1li=l1illl1i[iIIIiill(0x40c,')qtE')]||{},Ii1ilII=IlI111i[iIIIiill(0x29e,'69A!')](l1i1l1l1);let liiI1IIl=IlI111i[iIIIiill(0x2bd,'suJi')](IlI111i[iIIIiill(0x38a,'8HlT')](IlI111i[iIIIiill(0x2f9,'zsx^')](IlI111i[iIIIiill(0x349,'xQ%A')](IlI111i[iIIIiill(0x40e,'xQ%A')](IlI111i[iIIIiill(0x23c,'nfUT')](IlI111i[iIIIiill(0x43f,'[jJp')](IlI111i[iIIIiill(0x1dd,'c@XH')],i11iI1lI),IlI111i[iIIIiill(0x415,'R8*)')]),Iilli11i),IlI111i[iIIIiill(0x44c,'96!B')]),IiII1lIl),IlI111i[iIIIiill(0x26e,'fnKL')]),li1i1llI);iIiiI1li[i11iI1lI]?.[iIIIiill(0x29c,'8HlT')]&&(liiI1IIl=IlI111i[iIIIiill(0x291,'T4n)')](IlI111i[iIIIiill(0x30d,'Zjru')](liiI1IIl,IlI111i[iIIIiill(0x28e,'SBbl')]),iIiiI1li[i11iI1lI][iIIIiill(0x378,'nfUT')]));const I1liIili=await IlI111i[iIIIiill(0x1f6,'s*U5')](IIIl1i1i,liiI1IIl,{'timeout':0x1f40,'headers':{'X-Token':Ii1ilII,'X-Client':IlI111i[iIIIiill(0x439,'p])#')],'User-Agent':IlI111i[iIIIiill(0x3d3,'3UQY')]}});if(IlI111i[iIIIiill(0x445,'U34Z')](I1liIili?.[iIIIiill(0x29b,'xQ%A')]?.[iIIIiill(0x368,'cQ&$')],0xc8)&&I1liIili[iIIIiill(0x2e0,'7u*g')][iIIIiill(0x249,'^zlC')]&&IlI111i[iIIIiill(0x1e8,'[sVq')](i11iIiil,I1liIili[iIIIiill(0x347,'fQBi')][iIIIiill(0x3ea,'nKKY')])){const iiiiIi1l=I1liIili[iIIIiill(0x385,'8HlT')][iIIIiill(0x36b,'UbQ2')][iIIIiill(0x2d7,'Cl7l')]();return iiiiIi1l;}else{if(IlI111i[iIIIiill(0x262,'3UQY')](IlI111i[iIIIiill(0x3d4,'nfUT')],IlI111i[iIIIiill(0x3f5,'z]*!')])){IlI111i[iIIIiill(0x406,'aZ3I')](IIliIIil,IlI111i[iIIIiill(0x35b,')qtE')],I1liIili?.[iIIIiill(0x2ac,'z]*!')]);throw new Error(iIIIiill(0x2e9,'96!B')+(I1liIili?.[iIIIiill(0x1cf,'96!B')]?.[iIIIiill(0x41e,'[jJp')]??IlI111i[iIIIiill(0x37e,'96!B')]));}else{IlI111i[iIIIiill(0x28f,'7u*g')](llI11II1,IlI111i[iIIIiill(0x2f2,'Ipqv')],iIiI11ii[iIIIiill(0x295,'nKKY')]);throw II1I1Ii;}}}catch(lll1lllI){if(IlI111i[iIIIiill(0x423,'Cl7l')](IlI111i[iIIIiill(0x1d7,'3UQY')],IlI111i[iIIIiill(0x1d7,'3UQY')]))lIilII11=!![];else{IlI111i[iIIIiill(0x2ee,'fQBi')](IIliIIil,IlI111i[iIIIiill(0x2ed,'OXq9')],lll1lllI[iIIIiill(0x40b,'3UQY')]),IlI111i[iIIIiill(0x26a,'fQBi')](IIliIIil,IlI111i[iIIIiill(0x277,'nfUT')],lll1lllI);throw new Error(IlI111i[iIIIiill(0x2fa,'EMUQ')](IlI111i[iIIIiill(0x280,'U8E6')],lll1lllI[iIIIiill(0x1d2,'[sVq')]));}}},lII1ill1=Il1ilIll(0x31b,'^Qts');function ll1IIiI1(iiiillIl=0x6){const iiIiIIII=Il1ilIll,IiiIl1Ii={'XmSSK':function(lIIIiIl,Ii11l11i){return lIIIiIl<Ii11l11i;},'nexbv':function(IlIiIIlI,iiI1iI1I){return IlIiIIlI===iiI1iI1I;},'UwWXF':iiIiIIII(0x208,'z]*!'),'pyrzn':iiIiIIII(0x387,'ZARE'),'mQIBX':function(Ii1iI1li,iii1lIll){return Ii1iI1li*iii1lIll;}};let Ii11i1l1='';for(let I1I1li1I=0x0;IiiIl1Ii[iiIiIIII(0x2a5,'suJi')](I1I1li1I,iiiillIl);I1I1li1I++){IiiIl1Ii[iiIiIIII(0x442,'^Qts')](IiiIl1Ii[iiIiIIII(0x31e,'xQ%A')],IiiIl1Ii[iiIiIIII(0x2a6,'^zlC')])?l1lIIIl1=I1iii11i[iiIiIIII(0x3f7,'c@XH')]():Ii11i1l1+=lII1ill1[Math[iiIiIIII(0x407,'U8E6')](IiiIl1Ii[iiIiIIII(0x2d6,'[sVq')](Math[iiIiIIII(0x219,'Cx(6')](),lII1ill1[iiIiIIII(0x2cd,'Cx(6')]))];}return Ii11i1l1;}const l1iIl111=async(lI1IlI1I,IiIiIIlI)=>{const i1Ii1IIl=Il1ilIll,i1lII1li={'mDudU':i1Ii1IIl(0x3e0,'26iV'),'dMTaN':i1Ii1IIl(0x3b1,'p6Sf'),'tOCIU':i1Ii1IIl(0x256,'R8*)'),'iLdMU':i1Ii1IIl(0x297,'^zlC'),'HxiOP':i1Ii1IIl(0x293,'p6Sf'),'hyNXh':i1Ii1IIl(0x21d,'cQ&$'),'nLEDz':i1Ii1IIl(0x365,'aZ3I'),'YJYOW':i1Ii1IIl(0x41a,'Cx(6'),'xYfKY':i1Ii1IIl(0x3a2,'3UQY'),'QdrxP':i1Ii1IIl(0x32c,'zsx^'),'ULxiT':i1Ii1IIl(0x359,'6Bz2'),'qfmAS':i1Ii1IIl(0x27a,'zsx^'),'jjzxB':function(iilIlIll,illil1i){return iilIlIll(illil1i);},'QmkTe':function(I1lll1,liI1l1li,lilli1il){return I1lll1(liI1l1li,lilli1il);},'NPmZi':i1Ii1IIl(0x2ad,'U34Z'),'wRcUB':function(l11l1lII,IllIi1iI){return l11l1lII+IllIi1iI;},'yrzRQ':i1Ii1IIl(0x269,'aZ3I'),'ZsKEl':i1Ii1IIl(0x3b9,'SBbl'),'ZMTTU':function(Ii1iI1I1,ll11iIlI){return Ii1iI1I1===ll11iIlI;},'cPyZC':i1Ii1IIl(0x403,'z]*!'),'Ignrl':i1Ii1IIl(0x245,'ZARE'),'OIvxW':function(IlI1lliI,l1liIlll){return IlI1lliI===l1liIlll;},'TRMxQ':i1Ii1IIl(0x2ba,'Cl7l'),'cInIt':function(liiI1lii,Iillilii){return liiI1lii(Iillilii);},'jBFHa':i1Ii1IIl(0x458,'Zjru'),'nELCN':function(IiIliil1,ilIIl111){return IiIliil1!==ilIIl111;},'yaXnh':i1Ii1IIl(0x42f,'suJi'),'iDryv':i1Ii1IIl(0x1f4,'*q&)'),'BqYip':i1Ii1IIl(0x42e,'s*U5'),'vHXgK':i1Ii1IIl(0x2cf,'fQBi'),'zcyAC':function(IlII,II1l1Ill){return IlII(II1l1Ill);},'kgOgH':function(Iiii1i11,IIiIlIli){return Iiii1i11||IIiIlIli;},'KzyWc':function(Il1IIiI1,iIlIl11){return Il1IIiI1(iIlIl11);}},i1I11ilI=lI1IlI1I[i1Ii1IIl(0x2e8,'Cx(6')];if(!i1I11ilI)throw new Error(i1lII1li[i1Ii1IIl(0x43e,'k^MK')]);const IIIl1111={'128k':{'replacePath':i1lII1li[i1Ii1IIl(0x2df,'v5Gx')],'ext':i1lII1li[i1Ii1IIl(0x369,'^zlC')]},'320k':{'replacePath':i1lII1li[i1Ii1IIl(0x3e3,'R8*)')],'ext':i1lII1li[i1Ii1IIl(0x314,'^Qts')]},'flac':{'replacePath':i1lII1li[i1Ii1IIl(0x388,'z]*!')],'ext':i1lII1li[i1Ii1IIl(0x375,'v5Gx')]},'flac24bit':{'replacePath':i1lII1li[i1Ii1IIl(0x363,'BwAn')],'ext':i1lII1li[i1Ii1IIl(0x30e,'^zlC')]},'hires':{'replacePath':i1lII1li[i1Ii1IIl(0x312,'eR$A')],'ext':i1lII1li[i1Ii1IIl(0x2ec,'ZARE')]}},IiiiII11=i1Ii1IIl(0x370,'OXq9')+(lI1IlI1I[i1Ii1IIl(0x405,'eR$A')]||'')+i1Ii1IIl(0x3ac,'*q&)')+i1I11ilI+i1Ii1IIl(0x216,'c@XH'),llilIIl1={'User-Agent':i1lII1li[i1Ii1IIl(0x207,'s*U5')],'Connection':i1lII1li[i1Ii1IIl(0x233,'nKKY')],'Referer':i1lII1li[i1Ii1IIl(0x3e8,'Cl7l')],'channel':i1lII1li[i1Ii1IIl(0x35c,'v5Gx')],'By':i1lII1li[i1Ii1IIl(0x3ff,'cQ&$')],'Cookie':i1Ii1IIl(0x39d,'96!B')+i1lII1li[i1Ii1IIl(0x2cc,'T4n)')](ll1IIiI1,0x16)};let IIlllii1;try{IIlllii1=await i1lII1li[i1Ii1IIl(0x421,'BwAn')](IIIl1i1i,IiiiII11,{'method':i1lII1li[i1Ii1IIl(0x43d,'xQ%A')],'headers':llilIIl1,'timeout':0x1f40});}catch(l11llIi){throw new Error(i1lII1li[i1Ii1IIl(0x366,'v5Gx')](i1lII1li[i1Ii1IIl(0x241,'fnKL')],l11llIi[i1Ii1IIl(0x2c9,'BwAn')]));}i1lII1li[i1Ii1IIl(0x23e,'SBbl')](IIliIIil,i1lII1li[i1Ii1IIl(0x1fa,'U34Z')],IIlllii1[i1Ii1IIl(0x372,'s*U5')]);let IlillIIl;try{if(i1lII1li[i1Ii1IIl(0x400,'BwAn')](i1lII1li[i1Ii1IIl(0x25a,'R8*)')],i1lII1li[i1Ii1IIl(0x20e,'p])#')]))return lIi1I111;else IlillIIl=i1lII1li[i1Ii1IIl(0x36c,'aZ3I')](typeof IIlllii1[i1Ii1IIl(0x1fe,'69A!')],i1lII1li[i1Ii1IIl(0x3f1,'7u*g')])?JSON[i1Ii1IIl(0x3ee,'[jJp')](IIlllii1[i1Ii1IIl(0x28c,'s6Ck')]):IIlllii1[i1Ii1IIl(0x2fd,'T4n)')];}catch(i1li1l){throw new Error(i1Ii1IIl(0x2bc,'fnKL')+i1li1l[i1Ii1IIl(0x3fb,'U34Z')]+i1Ii1IIl(0x1d3,'BwAn')+i1lII1li[i1Ii1IIl(0x296,'c@XH')](String,IIlllii1[i1Ii1IIl(0x251,'zsx^')])[i1Ii1IIl(0x2f5,'v5Gx')](0x0,0xc8));}if(!IlillIIl)throw new Error(i1lII1li[i1Ii1IIl(0x418,'I$TL')]);if(i1lII1li[i1Ii1IIl(0x451,'7u*g')](IlillIIl[i1Ii1IIl(0x2b4,'c@XH')],i1lII1li[i1Ii1IIl(0x350,'*q&)')]))throw new Error(i1Ii1IIl(0x437,'v5Gx')+IlillIIl[i1Ii1IIl(0x449,'p])#')]+i1Ii1IIl(0x402,'I$TL')+(IlillIIl[i1Ii1IIl(0x3c6,')qtE')]||IlillIIl[i1Ii1IIl(0x404,'7u*g')]));if(!IlillIIl?.[i1Ii1IIl(0x2d1,'Cx(6')])throw new Error(i1lII1li[i1Ii1IIl(0x210,'U34Z')]);const lI1ll11I=IlillIIl[i1Ii1IIl(0x3c0,'[jJp')]?.[i1Ii1IIl(0x249,'^zlC')];if(!lI1ll11I)throw new Error(i1lII1li[i1Ii1IIl(0x1ce,'eR$A')]);const IIIIIiII=IIIl1111[IiIiIIlI]||IIIl1111[i1lII1li[i1Ii1IIl(0x272,'0*r@')]],lIIIiII=IIIl1111[i1lII1li[i1Ii1IIl(0x1de,'p6Sf')]];let Ili1I1Il=i1lII1li[i1Ii1IIl(0x44b,'p6Sf')](decodeURIComponent,i1lII1li[i1Ii1IIl(0x211,'EMUQ')](lI1ll11I,''));Ili1I1Il=Ili1I1Il[i1Ii1IIl(0x401,'eR$A')]('?')[0x0],Ili1I1Il=Ili1I1Il[i1Ii1IIl(0x203,')qtE')](lIIIiII[i1Ii1IIl(0x2be,'Ipqv')],IIIIIiII[i1Ii1IIl(0x391,'3UQY')]),Ili1I1Il=Ili1I1Il[i1Ii1IIl(0x30c,'nKKY')](/(\\.mp3|\\.flac)$/i,IIIIIiII[i1Ii1IIl(0x1d4,'U8E6')]);const I1IIllii=i1lII1li[i1Ii1IIl(0x31f,'wV8U')](encodeURI,Ili1I1Il);return I1IIllii;},iII1i1li=async(liIl11ll,I11iiIIl,i11I1lIi)=>{const Ii1Il1=Il1ilIll,lIi1li={'tFKiO':function(ililiiil,Iii111i1,iilIi1li){return ililiiil(Iii111i1,iilIi1li);},'fPnrU':Ii1Il1(0x204,'UbQ2'),'XKBNw':function(liiIiIl1,ilIIIlII){return liiIiIl1(ilIIIlII);},'aaaNd':Ii1Il1(0x3a1,'suJi'),'onnfo':function(IilIil1i,liiiIiI,illIll1l){return IilIil1i(liiiIiI,illIll1l);},'YBown':function(iI1i11lI,IIli1ill,IiIIIli1){return iI1i11lI(IIli1ill,IiIIIli1);}};lIi1li[Ii1Il1(0x2e6,'6Bz2')](IIIl1i1i,lIi1li[Ii1Il1(0x3e9,'T4n)')],{'timeout':0xbb8})[Ii1Il1(0x2a9,'6Bz2')](()=>{});const IilI1i1I=liIl11ll+'_'+(I11iiIIl?.[Ii1Il1(0x2a0,'c@XH')]||I11iiIIl?.[Ii1Il1(0x212,'Cl7l')]||I11iiIIl?.[Ii1Il1(0x2f6,'v5Gx')])+'_'+i11I1lIi,Ili11iii=lIi1li[Ii1Il1(0x34b,'7u*g')](I11llIil,IilI1i1I);if(Ili11iii)return lIi1li[Ii1Il1(0x238,'zsx^')](IIliIIil,lIi1li[Ii1Il1(0x438,'U8E6')],IilI1i1I),Ili11iii;let ii11Iii1=null;switch(liIl11ll){case'tx':ii11Iii1=await lIi1li[Ii1Il1(0x353,'^zlC')](liIIIiIl,I11iiIIl,i11I1lIi);break;case'qs':ii11Iii1=await lIi1li[Ii1Il1(0x257,'ZARE')](i111I1I1,I11iiIIl,i11I1lIi);break;case'wy':ii11Iii1=await lIi1li[Ii1Il1(0x424,'96!B')](ill1lll,I11iiIIl,i11I1lIi);break;case'kw':ii11Iii1=await lIi1li[Ii1Il1(0x1f3,'8HlT')](IlI11I1l,I11iiIIl,i11I1lIi);break;case'kg':ii11Iii1=await lIi1li[Ii1Il1(0x427,'69A!')](I1lii1l1,I11iiIIl,i11I1lIi);break;case'mg':ii11Iii1=await lIi1li[Ii1Il1(0x3cd,'p6Sf')](l1iIl111,I11iiIIl,i11I1lIi);break;default:throw new Error(Ii1Il1(0x25f,')qtE')+liIl11ll);}if(ii11Iii1)lIi1li[Ii1Il1(0x1f3,'8HlT')](iii111ii,IilI1i1I,ii11Iii1);return ii11Iii1;};IIi1I1i(iIIllIII[Il1ilIll(0x2a1,'aZ3I')],({action:iiIi1l1,source:Il1Illii,info:iiIi1li})=>{const lIlIliI1=Il1ilIll,lil1IlII={'oiCeU':function(llIli1I,ili1ll){return llIli1I!==ili1ll;},'jiQTt':lIlIliI1(0x447,'26iV'),'DSPvB':lIlIliI1(0x327,'ZARE'),'qunWH':function(lii11III,llIlI11I,l11IilIi,IIiiIIiI){return lii11III(llIlI11I,l11IilIi,IIiiIIiI);}};if(lil1IlII[lIlIliI1(0x2d4,'0*r@')](iiIi1l1,lil1IlII[lIlIliI1(0x3c8,'z]*!')]))return Promise[lIlIliI1(0x3bc,'nfUT')](lil1IlII[lIlIliI1(0x428,'ZARE')]);return lil1IlII[lIlIliI1(0x329,'[sVq')](iII1i1li,Il1Illii,iiIi1li[lIlIliI1(0x1e1,'I$TL')],iiIi1li[lIlIliI1(0x317,'EMUQ')]);});let iI1i1i11=![];if(!i11iIIll&&YuNingXi){const I1iiilI1=YuNingXi[Il1ilIll(0x3ed,'U8E6')]();if(I1iiilI1[Il1ilIll(0x38f,'p6Sf')](Il1ilIll(0x383,'U34Z'))){const illilll=I1iiilI1[Il1ilIll(0x34f,'I$TL')](0x3);illilll[Il1ilIll(0x2ef,'96!B')]===0x20&&(iI1i1i11=!![]);}}const lII11l1I={'wy':{'name':Il1ilIll(0x42a,'^zlC'),'type':Il1ilIll(0x202,'OXq9'),'actions':[Il1ilIll(0x414,')qtE')],'qualitys':i1il1ili['wy']},'kw':{'name':Il1ilIll(0x252,'EMUQ'),'type':Il1ilIll(0x3ad,'Ipqv'),'actions':[Il1ilIll(0x292,'p6Sf')],'qualitys':i1il1ili['kw']},'kg':{'name':Il1ilIll(0x3e5,'Cx(6'),'type':Il1ilIll(0x33d,'3UQY'),'actions':[Il1ilIll(0x35d,'3UQY')],'qualitys':i1il1ili['kg']},'mg':{'name':Il1ilIll(0x278,'8HlT'),'type':Il1ilIll(0x416,'UbQ2'),'actions':[Il1ilIll(0x335,'0*r@')],'qualitys':i1il1ili['mg']}},ii1I11I={...lII11l1I};iI1i1i11?(ii1I11I['tx']={'name':Il1ilIll(0x232,'Cx(6'),'type':Il1ilIll(0x323,'26iV'),'actions':[Il1ilIll(0x44a,'fQBi')],'qualitys':i1il1ili['tx']},ii1I11I['qs']={'name':Il1ilIll(0x356,'T4n)'),'type':Il1ilIll(0x336,'p6Sf'),'actions':[Il1ilIll(0x2cb,'96!B')],'qualitys':i1il1ili['qs']},IIliIIil(Il1ilIll(0x3ca,'SBbl'))):IIliIIil(Il1ilIll(0x303,'Cx(6'));const iIi11={'openDevTools':![],'sources':ii1I11I};IIi1iili&&Object[Il1ilIll(0x3b8,'nKKY')](iIi11,{'status':!![],'maxLimit':0x5,'timeout':0x2710});iI11lIlI(iIIllIII[Il1ilIll(0x236,'cQ&$')],iIi11),IIliIIil(Il1ilIll(0x2da,'8HlT'),I11Iii);";
+
+/* ===================== LX 运行时桥(内嵌) ===================== */
+var LXRuntime = (function () {
+var axios = require("axios");
+var CryptoJS = require("crypto-js");
+
+/* ================================ Buffer polyfill ================================ */
+
+var B64_CHARS =
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+
+function u8ToHex(bytes) {
+    var out = [];
+    for (var i = 0; i < bytes.length; i++) {
+        out.push((bytes[i] >> 4).toString(16), (bytes[i] & 15).toString(16));
+    }
+    return out.join("");
+}
+
+function hexToU8(hex) {
+    var out = new Uint8Array(hex.length >> 1);
+    for (var i = 0; i < out.length; i++) {
+        out[i] = parseInt(hex.substr(i * 2, 2), 16) || 0;
+    }
+    return out;
+}
+
+function u8ToB64(bytes) {
+    var out = "";
+    for (var i = 0; i < bytes.length; i += 3) {
+        var b1 = bytes[i];
+        var b2 = i + 1 < bytes.length ? bytes[i + 1] : -1;
+        var b3 = i + 2 < bytes.length ? bytes[i + 2] : -1;
+        out += B64_CHARS[b1 >> 2];
+        out += B64_CHARS[((b1 & 3) << 4) | (b2 >= 0 ? b2 >> 4 : 0)];
+        out += b2 < 0 ? "=" : B64_CHARS[((b2 & 15) << 2) | (b3 >= 0 ? b3 >> 6 : 0)];
+        out += b3 < 0 ? "=" : B64_CHARS[b3 & 63];
+    }
+    return out;
+}
+
+function b64ToU8(b64) {
+    var clean = b64.replace(/[^A-Za-z0-9+/]/g, "");
+    var out = new Uint8Array((clean.length * 3) >> 2);
+    var p = 0;
+    for (var i = 0; i < clean.length; i += 4) {
+        var c1 = B64_CHARS.indexOf(clean[i]);
+        var c2 = B64_CHARS.indexOf(clean[i + 1]);
+        var c3 = B64_CHARS.indexOf(clean[i + 2]);
+        var c4 = B64_CHARS.indexOf(clean[i + 3]);
+        if (c1 < 0 || c2 < 0) break;
+        if (p < out.length) out[p++] = (c1 << 2) | (c2 >> 4);
+        if (c3 >= 0 && p < out.length) out[p++] = ((c2 & 15) << 4) | (c3 >> 2);
+        if (c4 >= 0 && p < out.length) out[p++] = ((c3 & 3) << 6) | c4;
+    }
+    return out.subarray(0, p);
+}
+
+function utf8ToU8(str) {
+    var out = [];
+    for (var i = 0; i < str.length; i++) {
+        var code = str.codePointAt(i);
+        if (code > 0xffff) i++;
+        if (code < 0x80) {
+            out.push(code);
+        } else if (code < 0x800) {
+            out.push(0xc0 | (code >> 6), 0x80 | (code & 63));
+        } else if (code < 0x10000) {
+            out.push(
+                0xe0 | (code >> 12),
+                0x80 | ((code >> 6) & 63),
+                0x80 | (code & 63)
+            );
+        } else {
+            out.push(
+                0xf0 | (code >> 18),
+                0x80 | ((code >> 12) & 63),
+                0x80 | ((code >> 6) & 63),
+                0x80 | (code & 63)
+            );
+        }
+    }
+    return new Uint8Array(out);
+}
+
+function u8ToUtf8(bytes) {
+    var out = "";
+    var i = 0;
+    while (i < bytes.length) {
+        var b = bytes[i];
+        if (b < 0x80) {
+            out += String.fromCharCode(b);
+            i++;
+        } else if (b < 0xe0) {
+            out += String.fromCharCode(((b & 31) << 6) | (bytes[i + 1] & 63));
+            i += 2;
+        } else if (b < 0xf0) {
+            out += String.fromCharCode(
+                ((b & 15) << 12) | ((bytes[i + 1] & 63) << 6) | (bytes[i + 2] & 63)
+            );
+            i += 3;
+        } else {
+            var cp =
+                ((b & 7) << 18) |
+                ((bytes[i + 1] & 63) << 12) |
+                ((bytes[i + 2] & 63) << 6) |
+                (bytes[i + 3] & 63);
+            cp -= 0x10000;
+            out += String.fromCharCode(
+                0xd800 + (cp >> 10),
+                0xdc00 + (cp & 0x3ff)
+            );
+            i += 4;
+        }
+    }
+    return out;
+}
+
+function toBytes(arg, enc) {
+    if (arg instanceof Uint8Array) return new Uint8Array(arg);
+    if (Array.isArray(arg)) return new Uint8Array(arg);
+    if (typeof arg === "number") return new Uint8Array(Math.max(0, arg));
+    if (arg && typeof arg === "object" && typeof arg.length === "number") {
+        // LxBuffer 或其它类数组对象(脚本把结果回传给 utils 时)
+        var out = new Uint8Array(arg.length);
+        for (var i = 0; i < arg.length; i++) out[i] = arg[i] & 0xff;
+        return out;
+    }
+    if (typeof arg === "string") {
+        switch ((enc || "utf8").toLowerCase()) {
+            case "hex":
+                return hexToU8(arg);
+            case "base64":
+                return b64ToU8(arg);
+            case "utf8":
+            case "utf-8":
+                return utf8ToU8(arg);
+            default: // binary / latin1
+                var out = new Uint8Array(arg.length);
+                for (var i = 0; i < arg.length; i++) out[i] = arg.charCodeAt(i) & 0xff;
+                return out;
+        }
+    }
+    throw new Error("lx.utils.buffer.from: 不支持的参数类型");
+}
+
+function fromBytes(bytes, enc) {
+    switch ((enc || "utf8").toLowerCase()) {
+        case "hex":
+            return u8ToHex(bytes);
+        case "base64":
+            return u8ToB64(bytes);
+        case "utf8":
+        case "utf-8":
+            return u8ToUtf8(bytes);
+        default: {
+            var out = "";
+            for (var i = 0; i < bytes.length; i++)
+                out += String.fromCharCode(bytes[i]);
+            return out;
+        }
+    }
+}
+
+function LxBuffer(arg, enc) {
+    var bytes = toBytes(arg, enc);
+    // 不能直接 subclass Uint8Array(部分 JS 引擎对 subclass 数组有兼容问题),
+    // 用普通对象 + 下标访问,binary 视角即逐字节字符串
+    var obj = {};
+    for (var i = 0; i < bytes.length; i++) obj[i] = bytes[i];
+    obj.length = bytes.length;
+    obj.toString = function (format) {
+        return fromBytes(bytes, format);
+    };
+    return obj;
+}
+
+/* ================================ crypto ================================ */
+
+function toWordArray(bytesLike) {
+    // LxBuffer / Uint8Array / Array -> CryptoJS WordArray
+    var bytes = toBytes(bytesLike);
+    var words = [];
+    for (var i = 0; i < bytes.length; i += 4) {
+        words.push(
+            ((bytes[i] || 0) << 24) |
+            ((bytes[i + 1] || 0) << 16) |
+            ((bytes[i + 2] || 0) << 8) |
+            (bytes[i + 3] || 0)
+        );
+    }
+    return CryptoJS.lib.WordArray.create(words, bytes.length);
+}
+
+function wordArrayToBuffer(wa) {
+    var bytes = new Uint8Array(wa.sigBytes);
+    for (var i = 0; i < wa.sigBytes; i++) {
+        bytes[i] = (wa.words[i >>> 2] >>> (24 - (i % 4) * 8)) & 0xff;
+    }
+    return LxBuffer(bytes);
+}
+
+/* ================================ 事件总线 ================================ */
+
+var EVENT_NAMES = {
+    request: "request",
+    inited: "inited",
+    updateAlert: "updateAlert",
+};
+
+/* ================================ 对外 API ================================ */
+
+/**
+ * 启动一个 LX 音源脚本。
+ * @param {string} scriptText LX 脚本文本
+ * @param {object} [opts]
+ * @param {number} [opts.bootTimeout=12000]  初始化(inited 事件)超时
+ * @param {number} [opts.requestTimeout=9000] request() 默认超时
+ * @returns {Promise<LxRuntime>} resolve 后可通过 getMusicUrl 取链接
+ */
+function boot(scriptText, opts) {
+    opts = opts || {};
+    var bootTimeout = opts.bootTimeout || 12000;
+    var requestTimeout = opts.requestTimeout || 9000;
+
+    // 从头部注释解析脚本元信息(@name/@version/...),对齐宿主 currentScriptInfo
+    var scriptInfo = { name: "", description: "", version: "", author: "", homepage: "", rawScript: scriptText };
+    var head = scriptText.slice(0, 2048);
+    var metaRe = /@(\w+)\s+([^\r\n*]+)/g;
+    var m;
+    while ((m = metaRe.exec(head))) {
+        var key = m[1];
+        var val = m[2].trim();
+        if (key in scriptInfo && key !== "rawScript") scriptInfo[key] = val;
+    }
+
+    var requestHandler = null;
+    var initedPayload = null;
+    var updateAlertPayload = null;
+    var booted = false;
+
+    var lxApi = {
+        EVENT_NAMES: EVENT_NAMES,
+        version: "2.0.0",
+        env: "mobile",
+        currentScriptInfo: scriptInfo,
+        on: function (eventName, handler) {
+            if (eventName !== EVENT_NAMES.request) return Promise.reject(new Error("The event is not supported: " + eventName));
+            requestHandler = handler;
+            return Promise.resolve();
+        },
+        send: function (eventName, data) {
+            if (eventName === EVENT_NAMES.inited) {
+                if (booted) return Promise.reject(new Error("Script is inited"));
+                booted = true;
+                initedPayload = data || {};
+                return Promise.resolve();
+            }
+            if (eventName === EVENT_NAMES.updateAlert) {
+                if (updateAlertPayload) return Promise.reject(new Error("The update alert can only be called once."));
+                updateAlertPayload = data || {};
+                if (data && data.log) console.warn("[lx-runtime] 源更新提示:", String(data.log).slice(0, 200));
+                return Promise.resolve();
+            }
+            return Promise.reject(new Error("The event is not supported: " + eventName));
+        },
+        request: function (url, options, callback) {
+            return httpRequest(url, options || {}, callback, requestTimeout);
+        },
+        utils: {
+            crypto: {
+                md5: function (input) {
+                    if (input instanceof Uint8Array || (input && typeof input === "object" && typeof input.length === "number" && !(typeof input === "string"))) {
+                        return CryptoJS.MD5(toWordArray(input)).toString();
+                    }
+                    return CryptoJS.MD5(String(input)).toString();
+                },
+                aesEncrypt: function (buffer, mode, key, iv) {
+                    // 对齐 Node createCipheriv(mode, key, iv):块模式默认 PKCS7 填充
+                    var parts = String(mode || "").toLowerCase().split("-");
+                    var seg = parts[2] || "cbc";
+                    var cipherCfg = { mode: CryptoJS.mode[(seg || "cbc").toUpperCase()] };
+                    if (iv !== undefined && iv !== null) cipherCfg.iv = toWordArray(iv);
+                    if (seg !== "ecb") {
+                        if (cipherCfg.iv === undefined) throw new Error("aesEncrypt: 缺少 iv");
+                    }
+                    var cipher = CryptoJS.AES.encrypt(toWordArray(buffer), toWordArray(key), cipherCfg);
+                    return wordArrayToBuffer(cipher.ciphertext);
+                },
+                rsaEncrypt: function () {
+                    throw new Error("lx.utils.crypto.rsaEncrypt 暂不支持(现有音源未使用)");
+                },
+                randomBytes: function (size) {
+                    var wa = CryptoJS.lib.WordArray.random(size);
+                    return wordArrayToBuffer(wa);
+                },
+            },
+            buffer: {
+                from: function (arg, enc) {
+                    return LxBuffer(arg, enc);
+                },
+                bufToString: function (buf, format) {
+                    return LxBuffer(buf, "binary").toString(format);
+                },
+            },
+            zlib: {
+                inflate: function () {
+                    return Promise.reject(new Error("lx.utils.zlib 暂不支持(现有音源未使用)"));
+                },
+                deflate: function () {
+                    return Promise.reject(new Error("lx.utils.zlib 暂不支持(现有音源未使用)"));
+                },
+            },
+        },
+    };
+
+    function httpRequest(url, options, callback, defaultTimeout) {
+        var method = (options.method || "get").toUpperCase();
+        var headers = {};
+        if (options.headers) {
+            for (var k in options.headers) {
+                if (Object.prototype.hasOwnProperty.call(options.headers, k) && typeof options.headers[k] === "string") {
+                    headers[k] = options.headers[k];
+                }
+            }
+        }
+
+        // needle 语义:body > form > formData
+        var data;
+        var contentType = (function () {
+            for (var k in headers) {
+                if (k.toLowerCase() === "content-type") return headers[k];
+            }
+            return null;
+        })();
+
+        if (options.body !== undefined && options.body !== null) {
+            data = options.body;
+            if (typeof data === "object" && !(data instanceof Uint8Array)) {
+                if (contentType && contentType.toLowerCase().indexOf("json") !== -1) {
+                    data = JSON.stringify(data);
+                    if (!contentType) headers["Content-Type"] = "application/json";
+                } else {
+                    // needle 默认把对象表单编码
+                    data = formEncode(data);
+                    if (!contentType) headers["Content-Type"] = "application/x-www-form-urlencoded";
+                }
+            }
+        } else if (options.form !== undefined && options.form !== null) {
+            data = formEncode(options.form);
+            if (!contentType) headers["Content-Type"] = "application/x-www-form-urlencoded";
+        } else if (options.formData !== undefined && options.formData !== null) {
+            callback(new Error("lx.request: formData 暂不支持"));
+            return function () {};
+        }
+
+        var timeout = typeof options.timeout === "number" && options.timeout > 0
+            ? Math.min(options.timeout, 30000)
+            : defaultTimeout;
+
+        var axiosCfg = {
+            method: method,
+            url: url,
+            headers: headers,
+            timeout: timeout,
+            maxRedirects: typeof options.follow_max === "number" ? options.follow_max : 5,
+            // 保持响应为原始文本,再自行 JSON.parse,对齐 preload 的行为
+            transformResponse: [function (d) { return d; }],
+        };
+        if (data !== undefined) axiosCfg.data = data;
+        if (method === "GET" && data !== undefined) axiosCfg.url = url;
+
+        var settled = false;
+        if (global.LX_DEBUG) console.log("[lx-http]", method, url, data !== undefined ? "body:" + String(data).slice(0, 100) : "");
+        var done = function (err, resp, body) {
+            if (settled) return;
+            settled = true;
+            try { callback(err, resp, body); } catch (e) { console.error("[lx-runtime] 回调异常:", e && e.message); }
+        };
+
+        var abortController = typeof AbortController === "function" ? new AbortController() : null;
+        if (abortController) axiosCfg.signal = abortController.signal;
+
+        axios
+            .request(axiosCfg)
+            .then(function (response) {
+                if (global.LX_DEBUG) console.log("[lx-http]", response.status, "←", url, (typeof response.data === "string" ? response.data : "").slice(0, 150).replace(/\s+/g, " "));
+                var rawBody = typeof response.data === "string" ? response.data : "";
+                if (response.data && typeof response.data !== "string") {
+                    try { rawBody = JSON.stringify(response.data); } catch (e) { rawBody = String(response.data); }
+                }
+                var parsed = rawBody;
+                try { parsed = JSON.parse(rawBody); } catch (e) { /* 保持字符串 */ }
+                done(null, {
+                    statusCode: response.status,
+                    statusMessage: response.statusText || "",
+                    headers: response.headers,
+                    bytes: rawBody.length,
+                    body: parsed,
+                }, parsed);
+            })
+            .catch(function (err) {
+                var resp = err && err.response;
+                if (resp) {
+                    // HTTP 非 2xx:needle 依旧回调正常 resp,脚本自行判断 statusCode
+                    var rawBody2 = typeof resp.data === "string" ? resp.data : "";
+                    var parsed2 = rawBody2;
+                    try { parsed2 = JSON.parse(rawBody2); } catch (e) { /* 保持字符串 */ }
+                    done(null, {
+                        statusCode: resp.status,
+                        statusMessage: resp.statusText || "",
+                        headers: resp.headers,
+                        bytes: rawBody2.length,
+                        body: parsed2,
+                    }, parsed2);
+                } else {
+                    if (global.LX_DEBUG) console.log("[lx-http] 请求失败:", url, "->", (err && (err.code || err.message)) || "unknown");
+                    done(err || new Error("request failed"), null, null);
+                }
+            });
+
+        return function cancel() {
+            if (abortController && !settled) abortController.abort();
+        };
+    }
+
+    function formEncode(obj) {
+        var parts = [];
+        for (var k in obj) {
+            if (Object.prototype.hasOwnProperty.call(obj, k)) {
+                parts.push(encodeURIComponent(k) + "=" + encodeURIComponent(obj[k] === null || obj[k] === undefined ? "" : obj[k]));
+            }
+        }
+        return parts.join("&");
+    }
+
+    // 以非严格模式执行脚本(LX 脚本按宿主非严格环境编写,含混淆产物的八进制等写法);
+    // 通过形参遮蔽宿主全局,脚本只能看到注入的运行时。
+    // 注意:真实宿主中 contextBridge 会把 lx 暴露成真正的全局变量,
+    // 脚本可能直接使用裸标识符 `lx.xxx`(不经过 globalThis),因此 `lx` 必须单独注入
+    var wrapper = new Function(
+        "globalThis", "window", "self", "lx",
+        "console", "setTimeout", "setInterval", "clearTimeout", "clearInterval",
+        "require", "module", "exports", "process", "Buffer",
+        "fetch", "URL", "URLSearchParams", "XMLHttpRequest", "WebSocket", "document", "navigator",
+        scriptText
+    );
+    var sandboxGlobal = { lx: lxApi };
+
+    // fetch shim:Electron renderer 原生有 fetch,部分脚本(Hei/杰翔等)直接使用;
+    // 用 axios 兜底实现 WHATWG Response 的最小面
+    var fetchShim = function (url, options) {
+        options = options || {};
+        var headers = {};
+        if (options.headers) {
+            for (var k in options.headers) {
+                if (Object.prototype.hasOwnProperty.call(options.headers, k)) headers[k] = options.headers[k];
+            }
+        }
+        var body = options.body;
+        if (body && typeof body === "object" && !(body instanceof Uint8Array) && typeof body !== "string") {
+            try { body = JSON.stringify(body); } catch (e) { /* 保持 */ }
+        }
+        return axios
+            .request({
+                method: (options.method || "GET").toUpperCase(),
+                url: String(url),
+                headers: headers,
+                data: body,
+                timeout: requestTimeout,
+                maxRedirects: 5,
+                validateStatus: function () { return true; },
+                transformResponse: [function (d) { return d; }],
+            })
+            .then(function (response) {
+                var raw = typeof response.data === "string" ? response.data : "";
+                return {
+                    ok: response.status >= 200 && response.status < 300,
+                    status: response.status,
+                    statusText: response.statusText || "",
+                    headers: {
+                        get: function (name) {
+                            return response.headers[String(name).toLowerCase()] !== undefined
+                                ? response.headers[String(name).toLowerCase()]
+                                : null;
+                        },
+                    },
+                    text: function () { return Promise.resolve(raw); },
+                    json: function () { return Promise.resolve(JSON.parse(raw)); },
+                };
+            });
+    };
+
+    var bootedPromise = new Promise(function (resolve, reject) {
+        var timer = setTimeout(function () {
+            reject(new Error("LX 音源初始化超时(未在 " + bootTimeout + "ms 内发送 inited)"));
+        }, bootTimeout);
+        var onInit = function () {
+            clearTimeout(timer);
+            resolve(makeRuntime());
+        };
+
+        // send('inited') 是同步回调,先包装 lxApi.send 以触发 onInit
+        // 注意:rawSend 内部会同步置位 booted,必须在调用前快照,否则 inited 永远不会 resolve
+        var rawSend = lxApi.send;
+        lxApi.send = function (eventName, data) {
+            var wasBooted = booted;
+            var p = rawSend(eventName, data);
+            if (eventName === EVENT_NAMES.inited && !wasBooted) {
+                // 延后一拍,等 send 的 Promise 链走完
+                Promise.resolve(p).then(onInit, function () {}).catch(function () {});
+            }
+            return p;
+        };
+
+        try {
+            wrapper(
+                sandboxGlobal, sandboxGlobal, sandboxGlobal, lxApi,
+                console, setTimeout, setInterval, clearTimeout, clearInterval,
+                undefined, undefined, undefined, undefined, undefined,
+                fetchShim, undefined, undefined, undefined, undefined, undefined, undefined
+            );
+            if (global.LX_DEBUG) console.log("[boot] 脚本顶层执行完成");
+        } catch (err) {
+            clearTimeout(timer);
+            reject(new Error("LX 音源脚本执行失败: " + (err && err.message)));
+        }
+    });
+
+    function normalizeQualitys(q) {
+        if (Array.isArray(q)) return q.map(String);
+        if (typeof q === "string" && q) return q.split(",");
+        return [];
+    }
+
+    function makeRuntime() {
+        var sources = (initedPayload && initedPayload.sources) || {};
+        var supported = {};
+        for (var key in sources) {
+            if (!Object.prototype.hasOwnProperty.call(sources, key)) continue;
+            var s = sources[key];
+            if (!s || s.type !== "music") continue;
+            supported[key] = {
+                actions: s.actions || ["musicUrl"],
+                qualitys: normalizeQualitys(s.qualitys),
+            };
+        }
+        return {
+            scriptInfo: scriptInfo,
+            updateAlert: updateAlertPayload,
+            sources: supported,
+            isSourceSupported: function (source) {
+                return !!supported[source];
+            },
+            getSupportedQualitys: function (source) {
+                return (supported[source] && supported[source].qualitys.slice()) || [];
+            },
+            /** 取音乐链接,对齐宿主 request 事件协议 */
+            getMusicUrl: function (source, musicInfo, quality) {
+                if (!requestHandler) return Promise.reject(new Error("LX 音源未注册 request 事件"));
+                if (!supported[source]) return Promise.reject(new Error("该 LX 音源不支持平台: " + source));
+                return Promise.resolve()
+                    .then(function () {
+                        return requestHandler({ source: source, action: "musicUrl", info: { musicInfo: musicInfo, type: quality } });
+                    })
+                    .then(function (url) {
+                        if (typeof url !== "string" || url.length > 2048 || !/^https?:/.test(url)) {
+                            throw new Error("LX 音源返回了非法的链接");
+                        }
+                        return url;
+                    });
+            },
+        };
+    }
+
+    return bootedPromise;
+}
+
+return { boot: boot, EVENT_NAMES: EVENT_NAMES };
+
+})();
+
+/* ===================== 平台搜索(内嵌) ===================== */
+var PlatformSearch = (function () {
+const axios = require("axios");
+const CryptoJS = require("crypto-js");
+const qs = require("qs");
+const bigInt = require("big-integer");
+const he = require("he");
+
+const UA_PC =
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36";
+
+/* ============================== 酷我 kw ============================== */
+
+const kw = {
+    async searchMusic(query, page) {
+        const res = (
+            await axios.get("http://search.kuwo.cn/r.s", {
+                params: {
+                    all: query,
+                    ft: "music",
+                    itemset: "web_2013",
+                    client: "kt",
+                    pn: page - 1,
+                    rn: 30,
+                    rformat: "json",
+                    encoding: "utf8",
+                    pcjson: 1,
+                },
+            })
+        ).data;
+        const songs = (res.abslist || [])
+            .filter((_) => _?.payInfo?.listen_fragment !== "1")
+            .map((_) => {
+                const rid = _.MUSICRID.replace("MUSIC_", "");
+                return {
+                    id: rid,
+                    songmid: rid, // LX 取源字段
+                    title: he.decode(_.NAME || ""),
+                    artist: he.decode(_.ARTIST || ""),
+                    album: he.decode(_.ALBUM || ""),
+                    albumId: _.ALBUMID,
+                    artistId: _.ARTISTID,
+                    duration: Number(_.DURATION) || undefined,
+                    artwork: _.web_albumpic_short
+                        ? `https://img4.kuwo.cn/star/albumcover/256${_.web_albumpic_short.slice(
+                              _.web_albumpic_short.indexOf("/")
+                          )}`
+                        : undefined,
+                };
+            });
+        return { isEnd: (+res.PN + 1) * +res.RN >= +res.TOTAL, data: songs };
+    },
+};
+
+/* ============================== 酷狗 kg ============================== */
+
+const kg = {
+    async searchMusic(query, page) {
+        const res = (
+            await axios.get("http://mobilecdn.kugou.com/api/v3/search/song", {
+                headers: { "User-Agent": UA_PC },
+                params: { format: "json", keyword: query, page, pagesize: 30, showtype: 1 },
+            })
+        ).data;
+        const songs = (res.data?.info || [])
+            .filter((_) => _.privilege === 0 || _.privilege === 8)
+            .map((_) => ({
+                id: _.hash,
+                hash: _.hash, // LX 取源字段
+                title: _.songname,
+                artist:
+                    _.singername ??
+                    (_.authors?.map((a) => a?.author_name ?? "")?.join(", ") ||
+                        _.filename?.split("-")?.[0]?.trim()),
+                album: _.album_name ?? _.remark,
+                album_id: _.album_id,
+                album_audio_id: _.album_audio_id,
+                artwork: _.album_sizable_cover
+                    ? _.album_sizable_cover.replace("{size}", "400")
+                    : undefined,
+                "320hash": _["320hash"],
+                sqhash: _.sqhash,
+                origin_hash: _.origin_hash,
+            }));
+        return { isEnd: page * 30 >= res.data.total, data: songs };
+    },
+};
+
+/* ============================== 网易云 wy ============================== */
+
+function weapiRandomSecret() {
+    const chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+    let s = "";
+    for (let i = 0; i < 16; i++) s += chars.charAt(Math.floor(Math.random() * chars.length));
+    return s;
+}
+
+function weapiAesEncrypt(text, key) {
+    return CryptoJS.AES.encrypt(CryptoJS.enc.Utf8.parse(text), CryptoJS.enc.Utf8.parse(key), {
+        iv: CryptoJS.enc.Utf8.parse("0102030405060708"),
+        mode: CryptoJS.mode.CBC,
+    }).toString();
+}
+
+function weapiRsaEncrypt(text) {
+    const reversed = text.split("").reverse().join("");
+    const hex = reversed
+        .split("")
+        .map((ch) => ch.charCodeAt(0).toString(16))
+        .join("");
+    const res = bigInt(hex, 16)
+        .modPow(
+            bigInt("010001", 16),
+            bigInt(
+                "00e0b509f6259df8642dbc35662901477df22677ec152b5ff68ace615bb7b725152b3ab17a876aea8a5aa76d2e417629ec4ee341f56135fccf695280104e0312ecbda92557c93870114af6c9d05c4f7f0c3685b7a46bee255932575cce10b424d813cfe4875d3e82047b97ddef52741d546b8e289dc6935b3ece0462db0a22b8e7",
+                16
+            )
+        )
+        .toString(16);
+    return "0".repeat(256 - res.length) + res;
+}
+
+function getParamsAndEnc(text) {
+    const rand = weapiRandomSecret();
+    return {
+        params: weapiAesEncrypt(weapiAesEncrypt(text, "0CoJUm6Qyw8W8jud"), rand),
+        encSecKey: weapiRsaEncrypt(rand),
+    };
+}
+
+const wy = {
+    async searchMusic(query, page) {
+        const data = {
+            s: query,
+            limit: 30,
+            type: 1,
+            offset: (page - 1) * 30,
+            csrf_token: "",
+        };
+        const res = (
+            await axios.post(
+                "https://music.163.com/weapi/search/get",
+                qs.stringify(getParamsAndEnc(JSON.stringify(data))),
+                {
+                    headers: {
+                        authority: "music.163.com",
+                        "user-agent": UA_PC,
+                        "content-type": "application/x-www-form-urlencoded",
+                        origin: "https://music.163.com",
+                        referer: "https://music.163.com/search/",
+                    },
+                }
+            )
+        ).data;
+        const songs = (res.result?.songs || [])
+            .filter(
+                (_) => (_.fee === 0 || _.fee === 8) && (!_.privilege || _.privilege?.st >= 0)
+            )
+            .map((_) => ({
+                id: String(_.id),
+                songmid: String(_.id), // LX 取源字段
+                title: _.name,
+                artist: (_.ar || []).map((a) => a.name).join(", "),
+                album: _.al?.name,
+                albumId: _.al?.id,
+                artistId: _.ar?.[0]?.id,
+                duration: Math.round((_.dt || 0) / 1000),
+                artwork: _.al?.picUrl,
+            }));
+        return { isEnd: res.result?.songCount <= page * 30, data: songs };
+    },
+};
+
+/* ============================== 咪咕 mg ============================== */
+// 移植自 lx-music-desktop musicSdk/mg/musicSearch.js(jadeite v3 签名接口)
+
+function mgCreateSignature(time, str) {
+    const deviceId = "963B7AA0D21511ED807EE5846EC87D20";
+    const signatureMd5 = "6cdc72a439cef99a3418d2a78aa28c73";
+    const sign = CryptoJS.MD5(
+        `${str}${signatureMd5}yyapp2d16148780a1dcc7408e06336b98cfd50${deviceId}${time}`
+    ).toString();
+    return { sign, deviceId };
+}
+
+const mg = {
+    async searchMusic(query, page) {
+        const time = Date.now().toString();
+        const signData = mgCreateSignature(time, query);
+        const res = (
+            await axios.get(
+                `https://jadeite.migu.cn/music_search/v3/search/searchAll?isCorrect=0&isCopyright=1&searchSwitch=%7B%22song%22%3A1%2C%22album%22%3A0%2C%22singer%22%3A0%2C%22tagSong%22%3A1%2C%22mvSong%22%3A0%2C%22bestShow%22%3A1%2C%22songlist%22%3A0%2C%22lyricSong%22%3A0%7D&pageSize=30&text=${encodeURIComponent(
+                    query
+                )}&pageNo=${page}&sort=0&sid=USS`,
+                {
+                    headers: {
+                        uiVersion: "A_music_3.6.1",
+                        deviceId: signData.deviceId,
+                        timestamp: time,
+                        sign: signData.sign,
+                        channel: "0146921",
+                        "User-Agent":
+                            "Mozilla/5.0 (Linux; U; Android 11.0.0) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30",
+                    },
+                }
+            )
+        ).data;
+        const rawList = [];
+        const ids = new Set();
+        for (const group of res.songResultData?.resultList || []) {
+            for (const data of group || []) {
+                if (!data.songId || !data.copyrightId || ids.has(data.copyrightId)) continue;
+                ids.add(data.copyrightId);
+                rawList.push(data);
+            }
+        }
+        const songs = rawList.map((data) => {
+            let img = data.img3 || data.img2 || data.img1 || null;
+            if (img && !/^https?:/.test(img)) img = "http://d.musicapp.migu.cn" + img;
+            return {
+                id: data.copyrightId,
+                songmid: data.songId, // LX musicInfo.songmid(mg 的 songId)
+                copyrightId: data.copyrightId, // LX 取源字段
+                title: data.name,
+                artist: (data.singerList || []).map((s) => s.name).join(", "),
+                album: data.album,
+                albumId: data.albumId,
+                artwork: img,
+            };
+        });
+        return {
+            isEnd: songs.length < 30,
+            data: songs,
+        };
+    },
+};
+
+/* ============================== QQ tx ============================== */
+// 移植自 lx-music-desktop musicSdk/tx(u.y.qq.com musicu.fcg + zzcSign 签名)
+
+const ZZC_PART_1 = [23, 14, 6, 36, 16, 40, 7, 19];
+const ZZC_PART_2 = [16, 1, 32, 12, 19, 27, 8, 5];
+const ZZC_SCRAMBLE = [
+    89, 39, 179, 150, 218, 82, 58, 252, 177, 52, 186, 123, 120, 64, 242, 133, 143, 161, 121, 179,
+];
+
+function zzcSign(text) {
+    const hash = CryptoJS.SHA1(text).toString();
+    const part1 = ZZC_PART_1.map((i) => hash[i]).join("");
+    const part2 = ZZC_PART_2.map((i) => hash[i]).join("");
+    const bytes = ZZC_SCRAMBLE.map((v, i) => v ^ parseInt(hash.substr(i * 2, 2), 16));
+    // 手写 base64(两端都不可依赖 Buffer)
+    const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+    let b64 = "";
+    for (let i = 0; i < bytes.length; i += 3) {
+        const b1 = bytes[i];
+        const b2 = i + 1 < bytes.length ? bytes[i + 1] : -1;
+        const b3 = i + 2 < bytes.length ? bytes[i + 2] : -1;
+        b64 += chars[b1 >> 2];
+        b64 += chars[((b1 & 3) << 4) | (b2 >= 0 ? b2 >> 4 : 0)];
+        b64 += b2 < 0 ? "=" : chars[((b2 & 15) << 2) | (b3 >= 0 ? b3 >> 6 : 0)];
+        b64 += b3 < 0 ? "=" : chars[b3 & 63];
+    }
+    return ("zzc" + part1 + b64.replace(/[+/=]/g, "") + part2).toLowerCase();
+}
+
+function txGetSearchId() {
+    let guid = "";
+    for (let i = 0; i < 32; i++) guid += Math.floor(Math.random() * 16).toString(16);
+    return guid.toUpperCase() + String(Math.floor(Math.random() * 100000)).padStart(5, "0");
+}
+
+const tx = {
+    async searchMusic(query, page) {
+        const body = {
+            comm: {
+                _channelid: "0",
+                _os_version: "6.2.9200-2",
+                ct: "19",
+                cv: "2151",
+                guid: "1F70E520B2EAA7D25E11760783C53CA9",
+                patch: "118",
+                psrf_access_token_expiresAt: 0,
+                psrf_qqaccess_token: "",
+                psrf_qqopenid: "",
+                psrf_qqunionid: "",
+                tmeAppID: "qqmusic",
+                tmeLoginType: 0,
+                uin: "0",
+                wid: "7223299733393904640",
+            },
+            "music.search.SearchCgiService": {
+                module: "music.search.SearchCgiService",
+                method: "DoSearchForQQMusicDesktop",
+                param: {
+                    grp: 1,
+                    num_per_page: 30,
+                    page_num: page,
+                    query,
+                    remoteplace: "txt.newclient.top",
+                    search_type: 0,
+                    searchid: txGetSearchId(),
+                },
+            },
+        };
+        const sign = zzcSign(JSON.stringify(body));
+        const res = await axios.post(
+            `https://u.y.qq.com/cgi-bin/musics.fcg?sign=${sign}`,
+            JSON.stringify(body),
+            {
+                headers: {
+                    "User-Agent": "QQMusic 14090508(android 12)",
+                    "Content-Type": "application/json",
+                },
+            }
+        );
+        const req = res.data?.["music.search.SearchCgiService"] ?? res.data?.req;
+        if (!req || res.data.code !== 0 || req.code !== 0) throw new Error("QQ 搜索接口返回异常");
+        const songs = (req.data?.body?.song?.list || [])
+            .filter((item) => item.file?.media_mid)
+            .map((item) => ({
+                id: item.mid,
+                songmid: item.mid, // LX musicInfo.songmid(QQ song mid)
+                strMediaMid: item.file.media_mid,
+                songId: item.id,
+                title: item.title,
+                artist: (item.singer || []).map((s) => s.name).join(", "),
+                album: item.album?.name,
+                albumId: item.album?.mid,
+                duration: item.interval || undefined,
+                artwork: item.album?.mid
+                    ? `https://y.gtimg.cn/music/photo_new/T002R500x500M000${item.album.mid}.jpg`
+                    : item.singer?.[0]?.mid
+                      ? `https://y.gtimg.cn/music/photo_new/T001R500x500M000${item.singer[0].mid}.jpg`
+                      : undefined,
+            }));
+        return { isEnd: songs.length < 30, data: songs };
+    },
+};
+
+/* ============================== 公共映射 ============================== */
+
+/** MusicFree MusicItem -> LX 扁平 musicInfo(kg 用 hash,mg 用 copyrightId+songmid,tx 用 songmid+strMediaMid) */
+function toLxMusicInfo(platform, musicItem) {
+    const info = {
+        songmid: musicItem.songmid ?? musicItem.id,
+        hash: musicItem.hash ?? musicItem.id,
+        name: musicItem.title,
+        singer: musicItem.artist,
+        albumName: musicItem.album,
+        albumId: musicItem.albumId,
+        interval: null,
+        img: musicItem.artwork ?? null,
+    };
+    if (platform === "kg") info.hash = musicItem.hash ?? musicItem.id;
+    if (platform === "mg") {
+        info.copyrightId = musicItem.copyrightId ?? musicItem.id;
+        info.songmid = musicItem.songmid ?? musicItem.id;
+    }
+    if (platform === "tx") {
+        info.strMediaMid = musicItem.strMediaMid ?? musicItem.songmid ?? musicItem.id;
+        info.songId = musicItem.songId ?? null;
+        info.albumMid = musicItem.albumId ?? null;
+    }
+    return info;
+}
+
+const PLATFORM_NAMES = {
+    kw: "酷我音乐",
+    kg: "酷狗音乐",
+    wy: "网易云音乐",
+    mg: "咪咕音乐",
+    tx: "QQ音乐",
+};
+
+return { kw, kg, wy, mg, tx, toLxMusicInfo, PLATFORM_NAMES };
+
+})();
+
+/* ===================== 插件主体 ===================== */
+
+var QUALITY_CHAIN = {"low":["128k","192k","320k","flac","flac24bit","hires"],"standard":["320k","192k","128k","flac","flac24bit","hires"],"high":["flac","flac24bit","hires","320k","192k","128k"],"super":["flac24bit","hires","master","sky","jymaster","flac","320k","192k","128k"]};
+var __lxBootPromise = null;
+
+function ensureLx() {
+    if (!__lxBootPromise) {
+        __lxBootPromise = LXRuntime.boot(LX_SCRIPT, { bootTimeout: 45000, requestTimeout: 9000 });
+        __lxBootPromise.catch(function (e) {
+            console.warn("[Aya模板-酷我音乐] LX 音源初始化失败:", e && e.message);
+        });
+    }
+    return __lxBootPromise;
+}
+
+module.exports = {
+    platform: "Aya模板-酷我音乐",
+    version: "0.0.1",
+    author: "小趴菜",
+    srcUrl: "https://github.com/Crisy1084/music-free-plugins/raw/release/lx2musicfree/Aya%E6%A8%A1%E6%9D%BF/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90/index.js",
+    description: "酷我音乐 · LX 音源「aya `https://t.me/aya_app_tool`」移植(搜索=官方接口,取源=LX脚本)",
+    supportedSearchType: ["music"],
+
+    async search(query, page, type) {
+        if (type !== "music") return { isEnd: true, data: [] };
+        return PlatformSearch["kw"].searchMusic(query, page);
+    },
+
+    async getMediaSource(musicItem, quality) {
+        const lx = await ensureLx();
+        const supported = lx.getSupportedQualitys("kw");
+        const chain = QUALITY_CHAIN[quality] || QUALITY_CHAIN.low;
+        const lxQuality = chain.find((q) => supported.includes(q));
+        if (!lxQuality) return null;
+        const info = PlatformSearch.toLxMusicInfo("kw", musicItem);
+        const url = await lx.getMusicUrl("kw", info, lxQuality);
+        return {
+            url,
+            headers: { "User-Agent": "Mozilla/5.0 (Linux; Android 11) AppleWebKit/537.36" },
+            maxAge: 600,
+        };
+    },
+};
